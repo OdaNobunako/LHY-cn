@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>最后一百码 · 战术推演</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/panels.css" />
+    <link rel="stylesheet" href="/book.css" />
+    <link rel="stylesheet" href="/maps.css" />
+    <link rel="stylesheet" href="/scenarios.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img src="/mark.svg" alt="" />
+        <div>最后一百码<small>THE LAST HUNDRED YARDS</small></div>
+      </div>
+      <nav>
+        <button class="here" data-do="live">战术推演</button><button data-do="catalog">模组资料</button
+        ><button data-do="report">战报回放</button>
+      </nav>
+      <div class="tools">
+        <button data-do="help"><i data-icon="book"></i>规则库</button>
+        <button data-do="save"><i data-icon="save"></i>存档</button>
+        <button data-do="new" class="gold"><i data-icon="plus"></i>新建推演</button>
+      </div>
+    </header>
+    <main>
+      <div id="status"></div>
+      <section id="workspace">
+        <div class="field">
+          <div id="phases"></div>
+          <div id="map">
+            <svg id="battle" viewBox="0 0 2952 1968" role="group" aria-label="分区作战地图">
+              <image id="art" width="2952" height="1968" />
+              <g id="grid"></g>
+              <g id="pieces"></g>
+              <g id="arrows" pointer-events="none"></g>
+            </svg>
+            <div class="mapbadge"><i data-icon="layers"></i><b id="sector"></b><span id="scale"></span></div>
+            <div class="compass">
+              <img src="/assets/mark/North-Arrow.png" width="40" alt="北" />
+            </div>
+            <div id="legend"></div>
+            <div id="maptools">
+              <button title="测量视线 · 选择两个格" data-do="los"><i data-icon="los"></i></button>
+              <button title="显示或隐藏格号" data-do="labels"><i data-icon="grid"></i></button>
+              <b></b>
+              <button title="放大" data-do="plus"><i data-icon="plus"></i></button>
+              <button title="缩小" data-do="minus"><i data-icon="minus"></i></button>
+              <button title="复位地图" data-do="center"><i data-icon="center"></i></button>
+            </div>
+            <div id="measure" hidden></div>
+          </div>
+          <div class="mapfoot">
+            <div id="hover"></div>
+            <div class="auto">
+              <button data-do="once" title="由裁判执行一步示范"><i data-icon="step"></i>示范一步</button
+              ><button data-do="auto" id="auto"></button>
+            </div>
+          </div>
+        </div>
+        <aside>
+          <section class="panel" id="command"></section>
+          <section class="panel" id="history"></section>
+        </aside>
+      </section>
+      <div id="playback" hidden></div>
+    </main>
+    <section id="tabletop" hidden></section>
+    <dialog id="modal"></dialog>
+    <div role="status" id="toast" hidden></div>
+    <input id="input" type="file" accept=".json" hidden />
+    <script type="module" src="/app.ts"></script>
+  </body>
+</html>

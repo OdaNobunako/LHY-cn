@@ -1,0 +1,298 @@
+[
+  {
+    "id": "M01",
+    "number": 1,
+    "revision": 1,
+    "card": "Mission 1.2023-11-22.jpg",
+    "title": "On Their Own",
+    "name": "孤军奋战",
+    "date": "1944-12",
+    "location": "比利时 · 埃尔森博恩岭以东",
+    "background": "阿登战役期间，罗赫拉特与克林克尔特两村附近的美军在清晨遭到持续 90 分钟的炮击。第 99 师第 393 团 K 连与支援炮兵的通信中断。德军第 277 国民掷弹兵师借着雪地伪装逼近，普卢默上尉只能率余部独立防守。",
+    "north": "up",
+    "layout": [
+      {
+        "sector": 11,
+        "rotation": 90
+      }
+    ],
+    "excludeHalfEdges": [
+      "east",
+      "west"
+    ],
+    "attacker": "GE",
+    "initial": "GE",
+    "firstSetup": "US",
+    "forces": {
+      "US": {
+        "description": "Baker 步兵连第 2 排，配属 1 个机枪组。",
+        "steps": 7,
+        "cdl": 2,
+        "initiative": 0,
+        "coordination": 0,
+        "fbe": "north",
+        "deployment": {
+          "sector": 11,
+          "mode": "setup",
+          "northOf": 9,
+          "hidden": true,
+          "text": "先行隐藏部署在 11 号图第 9 排以北，含第 9 排（§20.9）。"
+        },
+        "platoons": [
+          "US.B.2"
+        ],
+        "mg": 1
+      },
+      "GE": {
+        "description": "第 2 步兵连第 2、3 排，配属 1 个机枪组。",
+        "steps": 13,
+        "cdl": 4,
+        "initiative": 2,
+        "coordination": 0,
+        "fbe": "south",
+        "deployment": {
+          "sector": 11,
+          "mode": "entry",
+          "edge": "south",
+          "concealed": false,
+          "text": "从南侧地图边缘任意位置入场，入场时不隐匿。"
+        },
+        "platoons": [
+          "GE.2.2",
+          "GE.2.3"
+        ],
+        "mg": 1
+      }
+    },
+    "objective": {
+      "sector": 11,
+      "church": "E4",
+      "type": "woodAndChurch",
+      "required": 5,
+      "text": "德军同时控制至少 5 个木制建筑格和 E4 教堂。"
+    },
+    "specialRules": [
+      "东、西两侧的边界半格不参与游戏。",
+      "德军单位以非隐匿状态入场。"
+    ],
+    "victory": {
+      "attackerMax": 35,
+      "defenderMin": 46,
+      "endScore": 46,
+      "subtractBuildingPoints": false
+    }
+  },
+  {
+    "id": "M08",
+    "number": 8,
+    "revision": 1,
+    "card": "Mission 8.2023-11-22.jpg",
+    "title": "Black Cat Blues",
+    "name": "黑猫布鲁斯",
+    "date": "1944-08-27",
+    "location": "法国南部 · 阿朗村",
+    "background": "科尔上尉率第 3 营 L 连抵达阿朗村外围。营主力尚在五英里外，正穿过马特林地。村里看似无人，侦察部队一出发便遭遇轻武器和迫击炮火，孤立的 L 连陷入苦战。",
+    "north": "up",
+    "layout": [
+      {
+        "sector": 11,
+        "rotation": 0
+      },
+      {
+        "sector": 3,
+        "rotation": 180
+      }
+    ],
+    "excludeHalfEdges": [],
+    "attacker": "US",
+    "initial": "US",
+    "firstSetup": "GE",
+    "forces": {
+      "US": {
+        "description": "Baker 步兵连全连、Able 坦克连第 1 排的 4 辆坦克，配属 2 个机枪组和 1 个 60 mm 迫击炮组。",
+        "steps": 24,
+        "cdl": 4,
+        "initiative": 2,
+        "coordination": 2,
+        "fbe": "south",
+        "deployment": {
+          "sector": 3,
+          "mode": "setup",
+          "southOf": "C",
+          "text": "在 3 号图 C 行以南部署，含 C 行。"
+        },
+        "platoons": [
+          "US.B.1",
+          "US.B.2",
+          "US.B.3"
+        ],
+        "mg": 2,
+        "armor": {
+          "platoon": "US.Arm.A.1",
+          "count": 4
+        },
+        "mortar": {
+          "caliber": "60 mm",
+          "observer": "US.FO.B.60mm",
+          "impact": "US.B.Primary.Impact",
+          "recoveryMax": 5,
+          "appliesToExtension": false
+        }
+      },
+      "GE": {
+        "description": "第 1 步兵连第 3 排，另加同排 1 个步兵分队。第 1 坦克连第 1 排提供 1 辆豹式坦克，另配属 2 个机枪组、1 个轻型反坦克武器组和 1 个 8 cm 迫击炮组。",
+        "steps": 10,
+        "cdl": 2,
+        "initiative": 0,
+        "coordination": 0,
+        "fbe": "north",
+        "deployment": {
+          "sector": 11,
+          "mode": "setup",
+          "northOf": "B",
+          "text": "先在 11 号图 B 行以北部署，含 B 行。"
+        },
+        "platoons": [
+          "GE.1.3"
+        ],
+        "extraSection": "GE.1.3",
+        "mg": 2,
+        "latw": 1,
+        "armor": {
+          "platoon": "GE.Pz.1.1",
+          "count": 1
+        },
+        "mortar": {
+          "caliber": "8 cm",
+          "observer": "GE.1.FO.8cm.Sec",
+          "impact": "GE.1.PI"
+        }
+      }
+    },
+    "objective": {
+      "sector": 11,
+      "church": "E4",
+      "type": "buildingPoints",
+      "required": 10,
+      "total": 13,
+      "churchPoints": 3,
+      "ruralPoints": 1,
+      "text": "美军在 11 号图控制至少 10 个建筑点，共 13 点。"
+    },
+    "specialRules": [
+      "E4 教堂计 3 点，其余每个乡村建筑格计 1 点。建筑点仅用于判定目标，不计入最终得分。",
+      "美军 60 mm 迫击炮恢复掷骰达到 5 或以下即可恢复。延长炮击掷骰不适用此修正。"
+    ],
+    "victory": {
+      "attackerMax": 40,
+      "defenderMin": 51,
+      "endScore": 51,
+      "subtractBuildingPoints": false
+    }
+  },
+  {
+    "id": "M44",
+    "number": 44,
+    "revision": 1,
+    "card": "Mission 44.2023-11-22.jpg",
+    "title": "Oberst Neubauer",
+    "name": "诺伊鲍尔上校",
+    "date": "1944-08-15",
+    "location": "波兰 · 波尼克村",
+    "background": "德军第394装甲掷弹兵团和第743坦克歼击营的残部在波尼克村休整。苏军近卫第53坦克旅从南面林地发起进攻。德军边打边撤，诺伊鲍尔上校凭借精准炮术击毁了数辆来袭的 T-34。",
+    "north": "up",
+    "layout": [
+      {
+        "sector": 41,
+        "rotation": 90
+      }
+    ],
+    "excludeHalfEdges": [
+      "east",
+      "west"
+    ],
+    "attacker": "US",
+    "initial": "US",
+    "firstSetup": "GE",
+    "forces": {
+      "US": {
+        "nationality": "SU",
+        "description": "近卫第1坦克连第2排（3 辆 T-34/85）、近卫第1步兵连及费德罗夫，配属 1 个近卫机枪组。",
+        "steps": 22,
+        "cdl": 8,
+        "initiative": 2,
+        "coordination": 2,
+        "fbe": "south",
+        "deployment": {
+          "sector": 41,
+          "mode": "entry",
+          "edge": "south",
+          "text": "在南缘图外、紧邻预定入场格的位置待命，行动时入场。"
+        },
+        "platoons": [
+          "GD.1.1",
+          "GD.1.2",
+          "GD.1.3"
+        ],
+        "commander": "GD.1.Federov",
+        "mg": 1,
+        "armor": {
+          "platoon": "GD.T.1.2",
+          "count": 3
+        }
+      },
+      "GE": {
+        "nationality": "GE",
+        "description": "第1装甲掷弹兵连第1排 4 步、第2排 3 步，配属 1 个机枪组及第1自行火炮连的 1 辆 JgdPz 38t。",
+        "steps": 9,
+        "cdl": 1,
+        "initiative": 0,
+        "coordination": 3,
+        "fbe": "north",
+        "deployment": {
+          "sector": 41,
+          "mode": "setup",
+          "northOf": 9,
+          "hidden": true,
+          "visibleHex": "F10",
+          "text": "先在第 10 排以北隐藏部署，不含第 10 排。另可在 F10 部署，但不能隐藏。"
+        },
+        "platoons": [
+          "GE.1.1",
+          "GE.1.2"
+        ],
+        "partial": [
+          4,
+          3
+        ],
+        "mg": 1,
+        "spg": "GE.SPG.1.3"
+      }
+    },
+    "objective": {
+      "sector": 41,
+      "church": "",
+      "type": "clearVillage",
+      "required": 1,
+      "forts": [
+        "41:E4",
+        "41:F4",
+        "41:F6"
+      ],
+      "text": "村内不再有未混乱的德军非车辆战斗单位。"
+    },
+    "specialRules": [
+      "东西两侧的半格不参与游戏。",
+      "村庄由彼此连通的建筑格组成。",
+      "德军在 E4、F4、F6 中秘密选择一格加固。守方受轻武器射击时 SADRM 为 −3，遭突击时获得 +2 AVM。",
+      "德军装甲掷弹兵及机枪组、苏军近卫步兵均为精英。",
+      "德军 JgdPz 38t 是精英支援单位（§3.2）。"
+    ],
+    "victory": {
+      "attackerMax": 30,
+      "defenderMin": 41,
+      "endScore": 41,
+      "subtractBuildingPoints": false
+    }
+  }
+]

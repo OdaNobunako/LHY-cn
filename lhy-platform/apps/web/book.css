@@ -1,0 +1,335 @@
+.trial-tabs button {
+  padding: 6px 10px;
+  margin-top: 0;
+  font-size: 13px;
+}
+dialog.book {
+  width: min(1160px, 96vw);
+  height: min(880px, 94dvh);
+  max-height: 94dvh;
+}
+dialog.book[open],
+.book .contents,
+.book-find,
+.book-read {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.book .caption {
+  padding: 14px 22px;
+}
+.book .contents {
+  padding: 0;
+  flex: 1;
+}
+.book-bar,
+.book-tabs,
+.book-actions,
+.book-source,
+.book-related {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.book-bar {
+  padding: 11px 20px;
+  border-bottom: 1px solid var(--edge);
+  font-size: 13px;
+}
+.book-bar div {
+  margin-right: auto;
+}
+.book-bar small {
+  color: var(--muted);
+  margin-left: 8px;
+  font-size: 12px;
+}
+.book-bar a,
+.book-read a,
+.book-read summary,
+.rule-link {
+  color: var(--gold);
+}
+.book-bar button,
+.book-actions button,
+.book-trial,
+.book-related button {
+  padding: 5px 10px;
+  background: #293834;
+  border: 1px solid #40534c;
+  font-size: 13px;
+}
+.book-bar [data-do='trials'],
+.book-trial {
+  color: var(--green);
+}
+.book-body {
+  flex: 1;
+  display: grid;
+  grid-template-columns: clamp(265px, 28vw, 336px) minmax(0, 1fr);
+  min-height: 0;
+}
+.book-find {
+  background: #15201e;
+  padding: 16px 12px 0;
+  border-right: 1px solid var(--edge);
+  gap: 10px;
+}
+.book-find input,
+.book-find select {
+  color: var(--ink);
+  background: #101917;
+  border: 1px solid #445750;
+  border-radius: 6px;
+  padding: 9px 10px;
+  width: 100%;
+  font: inherit;
+}
+.book-find input:focus,
+.book-find select:focus {
+  outline: 1px solid var(--gold);
+}
+.book-tabs {
+  gap: 6px;
+  flex-wrap: nowrap;
+}
+.book-tabs button {
+  flex: 1;
+  padding: 7px 0;
+  font-size: 13px;
+  background: #22302c;
+}
+.book-tabs .current {
+  color: #19241e;
+  background: var(--gold);
+  font-weight: 600;
+}
+#book-count {
+  color: var(--muted);
+  font-size: 12px;
+  padding-left: 4px;
+}
+#book-list {
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+}
+.book-hit,
+.book-more {
+  display: flex;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+  padding: 10px 9px;
+  gap: 10px;
+  line-height: 1.6;
+  border-bottom: 1px solid #34443e80;
+  border-radius: 0;
+  align-items: baseline;
+}
+.book-hit span {
+  font-size: 12px;
+  color: var(--green);
+  flex: none;
+}
+.book-hit b {
+  font-weight: 400;
+}
+.book-hit:hover,
+.book-hit.current {
+  background: #2e403a;
+}
+.book-hit.current {
+  color: var(--gold);
+  box-shadow: inset 3px 0 var(--gold);
+}
+.book-more {
+  justify-content: center;
+  color: var(--gold);
+}
+.book-actions {
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--edge);
+}
+.book-actions #book-back {
+  margin-right: auto;
+}
+#book-detail {
+  position: relative;
+  padding: 22px 26px 40px;
+  overflow: auto;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.book-source {
+  font-size: 12px;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.book-read h2 {
+  font-size: 23px;
+  line-height: 1.4;
+}
+.book-read h2 span {
+  color: var(--green);
+  margin-right: 6px;
+}
+.book-sub {
+  color: var(--muted);
+  margin: 6px 0 14px;
+  font-size: 13px;
+}
+.book-section {
+  font-size: 12px;
+  color: var(--green);
+  margin-top: 20px;
+  letter-spacing: 0.07em;
+}
+.book-related {
+  margin: 10px 0 20px;
+  gap: 7px;
+}
+.book-related button {
+  text-align: left;
+}
+#book-detail p {
+  margin: 9px 0;
+  color: #dce3dc;
+  font-size: 15px;
+  line-height: 1.86;
+}
+#book-detail .book-focus,
+#book-detail .book-notice {
+  border-left: 3px solid var(--gold);
+  background: #eac47910;
+  padding: 9px 12px;
+  color: #f0d69e;
+}
+#book-detail details {
+  margin-top: 18px;
+  border-top: 1px solid var(--edge);
+}
+#book-detail summary {
+  padding: 12px 0;
+  cursor: pointer;
+}
+.table-scroll {
+  margin: 14px 0;
+  overflow: auto;
+}
+.book table {
+  width: 100%;
+  border-spacing: 0;
+  font-size: 14px;
+  text-align: left;
+  overflow-wrap: normal;
+}
+.book th,
+.book td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--edge);
+}
+.book th {
+  background: #31443e;
+  color: #ccdfc1;
+  white-space: nowrap;
+}
+.book td {
+  min-width: 46px;
+}
+.book td:first-child {
+  color: var(--gold);
+  min-width: 80px;
+}
+.book tr:nth-child(even) td {
+  background: #24322e;
+}
+.rule-link {
+  font-size: 12px;
+  margin: 0 2px;
+  display: inline;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+.rule-link:hover {
+  text-decoration: underline;
+}
+.proposal .rule-link {
+  font-size: inherit;
+}
+#command .paneltitle .rule-link {
+  margin-left: auto;
+}
+#command .paneltitle .rule-link + .lit {
+  margin-left: 0;
+}
+@media (max-width: 760px) {
+  dialog.book {
+    max-width: 97vw;
+    width: 97vw;
+  }
+  .book .contents {
+    display: block;
+    overflow: auto;
+  }
+  .book .caption {
+    padding: 10px 14px;
+  }
+  .book .caption h2 {
+    font-size: 17px;
+  }
+  .book-body {
+    display: block;
+  }
+  .book-bar {
+    padding: 9px 12px;
+  }
+  .book-bar small {
+    display: block;
+    margin: 4px 0 0;
+  }
+  .book-find {
+    border-right: none;
+    padding: 10px;
+    gap: 7px;
+  }
+  .book-find input,
+  .book-find select {
+    padding: 7px;
+  }
+  #book-list {
+    flex: auto;
+    max-height: 22dvh;
+  }
+  .book-hit {
+    padding: 7px;
+  }
+  .book-actions {
+    padding: 8px;
+    gap: 4px;
+    border-top: 1px solid var(--edge);
+  }
+  .book-actions button {
+    font-size: 12px;
+    padding: 5px 6px;
+  }
+  #book-detail {
+    padding: 14px;
+    min-height: 45dvh;
+    overflow: visible;
+  }
+  .book-read h2 {
+    font-size: 19px;
+  }
+  .book-read {
+    display: block;
+  }
+  .book-source {
+    gap: 9px;
+  }
+  .book-find input {
+    font-size: 16px;
+  }
+}

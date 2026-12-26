@@ -1,0 +1,30 @@
+{
+  "version": "training-4.3.1",
+  "mission": "T01",
+  "revision": 1,
+  "seed": 15,
+  "actions": [
+    "fire/US.A.1.2/G8",
+    "move/US.A.1.1/G6",
+    "move/US.A.1.3/F5",
+    "pass",
+    "move/GE.1.1.2/F7",
+    "assault/GE.1.1.1/G6",
+    "fire/GE.1.1.3/G6",
+    "pass",
+    "resolve",
+    "resolve/G6",
+    "finish",
+    "recover/US.A.1.1",
+    "assault/US.A.1.3/F7",
+    "fire/US.A.1.2/F7",
+    "pass",
+    "recover/GE.1.1.1",
+    "fire/GE.1.1.2/F6",
+    "fire/GE.1.1.3/F6",
+    "pass",
+    "resolve",
+    "resolve/F7",
+    "finish"
+  ]
+}

@@ -1,0 +1,9394 @@
+[
+  {
+    "sector": 3,
+    "file": "Sector_3_v2.jpg",
+    "width": 2952,
+    "height": 1968,
+    "yards": 50,
+    "walls": [],
+    "cells": [
+      {
+        "h": "K1",
+        "x": 1,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K2",
+          "J0",
+          "J1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K2",
+        "x": 3,
+        "y": 0,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K1",
+          "K3",
+          "J1",
+          "J2"
+        ],
+        "roads": [
+          "J1"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K3",
+        "x": 5,
+        "y": 0,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K2",
+          "K4",
+          "J2",
+          "J3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K4",
+        "x": 7,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K3",
+          "K5",
+          "J3",
+          "J4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K5",
+        "x": 9,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K4",
+          "K6",
+          "J4",
+          "J5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K6",
+        "x": 11,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K5",
+          "K7",
+          "J5",
+          "J6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K7",
+        "x": 13,
+        "y": 0,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K6",
+          "K8",
+          "J6",
+          "J7"
+        ],
+        "roads": [
+          "J6"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K8",
+        "x": 15,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K7",
+          "K9",
+          "J7",
+          "J8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K9",
+        "x": 17,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K8",
+          "K10",
+          "J8",
+          "J9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K10",
+        "x": 19,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K9",
+          "K11",
+          "J9",
+          "J10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K11",
+        "x": 21,
+        "y": 0,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K10",
+          "K12",
+          "J10",
+          "J11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K12",
+        "x": 23,
+        "y": 0,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K11",
+          "K13",
+          "J11",
+          "J12"
+        ],
+        "roads": [
+          "J12"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K13",
+        "x": 25,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K12",
+          "J12",
+          "J13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J0",
+        "x": 0,
+        "y": 1,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K1",
+          "J1",
+          "I1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J1",
+        "x": 2,
+        "y": 1,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "K1",
+          "K2",
+          "J0",
+          "J2",
+          "I1",
+          "I2"
+        ],
+        "roads": [
+          "K2"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J2",
+        "x": 4,
+        "y": 1,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K2",
+          "K3",
+          "J1",
+          "J3",
+          "I2",
+          "I3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J3",
+        "x": 6,
+        "y": 1,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K3",
+          "K4",
+          "J2",
+          "J4",
+          "I3",
+          "I4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J4",
+        "x": 8,
+        "y": 1,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K4",
+          "K5",
+          "J3",
+          "J5",
+          "I4",
+          "I5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J5",
+        "x": 10,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K5",
+          "K6",
+          "J4",
+          "J6",
+          "I5",
+          "I6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J6",
+        "x": 12,
+        "y": 1,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K6",
+          "K7",
+          "J5",
+          "J7",
+          "I6",
+          "I7"
+        ],
+        "roads": [
+          "K7",
+          "I7"
+        ],
+        "trails": [
+          "I6"
+        ],
+        "walls": []
+      },
+      {
+        "h": "J7",
+        "x": 14,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K7",
+          "K8",
+          "J6",
+          "J8",
+          "I7",
+          "I8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J8",
+        "x": 16,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K8",
+          "K9",
+          "J7",
+          "J9",
+          "I8",
+          "I9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J9",
+        "x": 18,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K9",
+          "K10",
+          "J8",
+          "J10",
+          "I9",
+          "I10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J10",
+        "x": 20,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K10",
+          "K11",
+          "J9",
+          "J11",
+          "I10",
+          "I11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J11",
+        "x": 22,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K11",
+          "K12",
+          "J10",
+          "J12",
+          "I11",
+          "I12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J12",
+        "x": 24,
+        "y": 1,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K12",
+          "K13",
+          "J11",
+          "J13",
+          "I12",
+          "I13"
+        ],
+        "roads": [
+          "K12",
+          "I13"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J13",
+        "x": 26,
+        "y": 1,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K13",
+          "J12",
+          "I13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I1",
+        "x": 1,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J0",
+          "J1",
+          "I2",
+          "H0",
+          "H1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I2",
+        "x": 3,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J1",
+          "J2",
+          "I1",
+          "I3",
+          "H1",
+          "H2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I3",
+        "x": 5,
+        "y": 2,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J2",
+          "J3",
+          "I2",
+          "I4",
+          "H2",
+          "H3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I4",
+        "x": 7,
+        "y": 2,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J3",
+          "J4",
+          "I3",
+          "I5",
+          "H3",
+          "H4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I5",
+        "x": 9,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J4",
+          "J5",
+          "I4",
+          "I6",
+          "H4",
+          "H5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I6",
+        "x": 11,
+        "y": 2,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J5",
+          "J6",
+          "I5",
+          "I7",
+          "H5",
+          "H6"
+        ],
+        "roads": [],
+        "trails": [
+          "J6",
+          "H6"
+        ],
+        "walls": []
+      },
+      {
+        "h": "I7",
+        "x": 13,
+        "y": 2,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J6",
+          "J7",
+          "I6",
+          "I8",
+          "H6",
+          "H7"
+        ],
+        "roads": [
+          "J6",
+          "H7"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I8",
+        "x": 15,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J7",
+          "J8",
+          "I7",
+          "I9",
+          "H7",
+          "H8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I9",
+        "x": 17,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J8",
+          "J9",
+          "I8",
+          "I10",
+          "H8",
+          "H9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I10",
+        "x": 19,
+        "y": 2,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J9",
+          "J10",
+          "I9",
+          "I11",
+          "H9",
+          "H10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I11",
+        "x": 21,
+        "y": 2,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J10",
+          "J11",
+          "I10",
+          "I12",
+          "H10",
+          "H11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I12",
+        "x": 23,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J11",
+          "J12",
+          "I11",
+          "I13",
+          "H11",
+          "H12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I13",
+        "x": 25,
+        "y": 2,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J12",
+          "J13",
+          "I12",
+          "H12",
+          "H13"
+        ],
+        "roads": [
+          "J12",
+          "H13"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H0",
+        "x": 0,
+        "y": 3,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I1",
+          "H1",
+          "G1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H1",
+        "x": 2,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I1",
+          "I2",
+          "H0",
+          "H2",
+          "G1",
+          "G2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H2",
+        "x": 4,
+        "y": 3,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I2",
+          "I3",
+          "H1",
+          "H3",
+          "G2",
+          "G3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H3",
+        "x": 6,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I3",
+          "I4",
+          "H2",
+          "H4",
+          "G3",
+          "G4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H4",
+        "x": 8,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I4",
+          "I5",
+          "H3",
+          "H5",
+          "G4",
+          "G5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H5",
+        "x": 10,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I5",
+          "I6",
+          "H4",
+          "H6",
+          "G5",
+          "G6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H6",
+        "x": 12,
+        "y": 3,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "I6",
+          "I7",
+          "H5",
+          "H7",
+          "G6",
+          "G7"
+        ],
+        "roads": [],
+        "trails": [
+          "I6",
+          "H7"
+        ],
+        "walls": []
+      },
+      {
+        "h": "H7",
+        "x": 14,
+        "y": 3,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I7",
+          "I8",
+          "H6",
+          "H8",
+          "G7",
+          "G8"
+        ],
+        "roads": [
+          "I7",
+          "H8"
+        ],
+        "trails": [
+          "H6",
+          "G8"
+        ],
+        "walls": []
+      },
+      {
+        "h": "H8",
+        "x": 16,
+        "y": 3,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I8",
+          "I9",
+          "H7",
+          "H9",
+          "G8",
+          "G9"
+        ],
+        "roads": [
+          "H7",
+          "G9"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H9",
+        "x": 18,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I9",
+          "I10",
+          "H8",
+          "H10",
+          "G9",
+          "G10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H10",
+        "x": 20,
+        "y": 3,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I10",
+          "I11",
+          "H9",
+          "H11",
+          "G10",
+          "G11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H11",
+        "x": 22,
+        "y": 3,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I11",
+          "I12",
+          "H10",
+          "H12",
+          "G11",
+          "G12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H12",
+        "x": 24,
+        "y": 3,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I12",
+          "I13",
+          "H11",
+          "H13",
+          "G12",
+          "G13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H13",
+        "x": 26,
+        "y": 3,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I13",
+          "H12",
+          "G13"
+        ],
+        "roads": [
+          "I13",
+          "G13"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G1",
+        "x": 1,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H0",
+          "H1",
+          "G2",
+          "F0",
+          "F1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G2",
+        "x": 3,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H1",
+          "H2",
+          "G1",
+          "G3",
+          "F1",
+          "F2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G3",
+        "x": 5,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H2",
+          "H3",
+          "G2",
+          "G4",
+          "F2",
+          "F3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G4",
+        "x": 7,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H3",
+          "H4",
+          "G3",
+          "G5",
+          "F3",
+          "F4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G5",
+        "x": 9,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H4",
+          "H5",
+          "G4",
+          "G6",
+          "F4",
+          "F5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G6",
+        "x": 11,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H5",
+          "H6",
+          "G5",
+          "G7",
+          "F5",
+          "F6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G7",
+        "x": 13,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H6",
+          "H7",
+          "G6",
+          "G8",
+          "F6",
+          "F7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G8",
+        "x": 15,
+        "y": 4,
+        "half": false,
+        "ground": "stone",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H7",
+          "H8",
+          "G7",
+          "G9",
+          "F7",
+          "F8"
+        ],
+        "roads": [],
+        "trails": [
+          "H7",
+          "G9"
+        ],
+        "walls": []
+      },
+      {
+        "h": "G9",
+        "x": 17,
+        "y": 4,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H8",
+          "H9",
+          "G8",
+          "G10",
+          "F8",
+          "F9"
+        ],
+        "roads": [
+          "H8",
+          "F9"
+        ],
+        "trails": [
+          "G8"
+        ],
+        "walls": []
+      },
+      {
+        "h": "G10",
+        "x": 19,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H9",
+          "H10",
+          "G9",
+          "G11",
+          "F9",
+          "F10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G11",
+        "x": 21,
+        "y": 4,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H10",
+          "H11",
+          "G10",
+          "G12",
+          "F10",
+          "F11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G12",
+        "x": 23,
+        "y": 4,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H11",
+          "H12",
+          "G11",
+          "G13",
+          "F11",
+          "F12"
+        ],
+        "roads": [
+          "G13"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G13",
+        "x": 25,
+        "y": 4,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H12",
+          "H13",
+          "G12",
+          "F12",
+          "F13"
+        ],
+        "roads": [
+          "H13",
+          "F13",
+          "G12"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F0",
+        "x": 0,
+        "y": 5,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G1",
+          "F1",
+          "E1"
+        ],
+        "roads": [
+          "F1"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F1",
+        "x": 2,
+        "y": 5,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G1",
+          "G2",
+          "F0",
+          "F2",
+          "E1",
+          "E2"
+        ],
+        "roads": [
+          "F0",
+          "E2"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F2",
+        "x": 4,
+        "y": 5,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G2",
+          "G3",
+          "F1",
+          "F3",
+          "E2",
+          "E3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F3",
+        "x": 6,
+        "y": 5,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G3",
+          "G4",
+          "F2",
+          "F4",
+          "E3",
+          "E4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F4",
+        "x": 8,
+        "y": 5,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G4",
+          "G5",
+          "F3",
+          "F5",
+          "E4",
+          "E5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F5",
+        "x": 10,
+        "y": 5,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G5",
+          "G6",
+          "F4",
+          "F6",
+          "E5",
+          "E6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F6",
+        "x": 12,
+        "y": 5,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G6",
+          "G7",
+          "F5",
+          "F7",
+          "E6",
+          "E7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F7",
+        "x": 14,
+        "y": 5,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G7",
+          "G8",
+          "F6",
+          "F8",
+          "E7",
+          "E8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F8",
+        "x": 16,
+        "y": 5,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G8",
+          "G9",
+          "F7",
+          "F9",
+          "E8",
+          "E9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F9",
+        "x": 18,
+        "y": 5,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G9",
+          "G10",
+          "F8",
+          "F10",
+          "E9",
+          "E10"
+        ],
+        "roads": [
+          "G9",
+          "E10"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F10",
+        "x": 20,
+        "y": 5,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G10",
+          "G11",
+          "F9",
+          "F11",
+          "E10",
+          "E11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F11",
+        "x": 22,
+        "y": 5,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G11",
+          "G12",
+          "F10",
+          "F12",
+          "E11",
+          "E12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F12",
+        "x": 24,
+        "y": 5,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G12",
+          "G13",
+          "F11",
+          "F13",
+          "E12",
+          "E13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F13",
+        "x": 26,
+        "y": 5,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G13",
+          "F12",
+          "E13"
+        ],
+        "roads": [
+          "G13"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E1",
+        "x": 1,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F0",
+          "F1",
+          "E2",
+          "D0",
+          "D1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E2",
+        "x": 3,
+        "y": 6,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F1",
+          "F2",
+          "E1",
+          "E3",
+          "D1",
+          "D2"
+        ],
+        "roads": [
+          "F1",
+          "D2"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E3",
+        "x": 5,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F2",
+          "F3",
+          "E2",
+          "E4",
+          "D2",
+          "D3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E4",
+        "x": 7,
+        "y": 6,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F3",
+          "F4",
+          "E3",
+          "E5",
+          "D3",
+          "D4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E5",
+        "x": 9,
+        "y": 6,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F4",
+          "F5",
+          "E4",
+          "E6",
+          "D4",
+          "D5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E6",
+        "x": 11,
+        "y": 6,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F5",
+          "F6",
+          "E5",
+          "E7",
+          "D5",
+          "D6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E7",
+        "x": 13,
+        "y": 6,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F6",
+          "F7",
+          "E6",
+          "E8",
+          "D6",
+          "D7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E8",
+        "x": 15,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F7",
+          "F8",
+          "E7",
+          "E9",
+          "D7",
+          "D8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E9",
+        "x": 17,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F8",
+          "F9",
+          "E8",
+          "E10",
+          "D8",
+          "D9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E10",
+        "x": 19,
+        "y": 6,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F9",
+          "F10",
+          "E9",
+          "E11",
+          "D9",
+          "D10"
+        ],
+        "roads": [
+          "F9",
+          "D9"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E11",
+        "x": 21,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F10",
+          "F11",
+          "E10",
+          "E12",
+          "D10",
+          "D11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E12",
+        "x": 23,
+        "y": 6,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F11",
+          "F12",
+          "E11",
+          "E13",
+          "D11",
+          "D12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E13",
+        "x": 25,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F12",
+          "F13",
+          "E12",
+          "D12",
+          "D13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D0",
+        "x": 0,
+        "y": 7,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E1",
+          "D1",
+          "C1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D1",
+        "x": 2,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E1",
+          "E2",
+          "D0",
+          "D2",
+          "C1",
+          "C2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D2",
+        "x": 4,
+        "y": 7,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E2",
+          "E3",
+          "D1",
+          "D3",
+          "C2",
+          "C3"
+        ],
+        "roads": [
+          "E2",
+          "C2"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D3",
+        "x": 6,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E3",
+          "E4",
+          "D2",
+          "D4",
+          "C3",
+          "C4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D4",
+        "x": 8,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E4",
+          "E5",
+          "D3",
+          "D5",
+          "C4",
+          "C5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D5",
+        "x": 10,
+        "y": 7,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E5",
+          "E6",
+          "D4",
+          "D6",
+          "C5",
+          "C6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D6",
+        "x": 12,
+        "y": 7,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E6",
+          "E7",
+          "D5",
+          "D7",
+          "C6",
+          "C7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D7",
+        "x": 14,
+        "y": 7,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E7",
+          "E8",
+          "D6",
+          "D8",
+          "C7",
+          "C8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D8",
+        "x": 16,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E8",
+          "E9",
+          "D7",
+          "D9",
+          "C8",
+          "C9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D9",
+        "x": 18,
+        "y": 7,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E9",
+          "E10",
+          "D8",
+          "D10",
+          "C9",
+          "C10"
+        ],
+        "roads": [
+          "E10",
+          "C9"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D10",
+        "x": 20,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E10",
+          "E11",
+          "D9",
+          "D11",
+          "C10",
+          "C11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D11",
+        "x": 22,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E11",
+          "E12",
+          "D10",
+          "D12",
+          "C11",
+          "C12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D12",
+        "x": 24,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E12",
+          "E13",
+          "D11",
+          "D13",
+          "C12",
+          "C13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D13",
+        "x": 26,
+        "y": 7,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E13",
+          "D12",
+          "C13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C1",
+        "x": 1,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D0",
+          "D1",
+          "C2",
+          "B0",
+          "B1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C2",
+        "x": 3,
+        "y": 8,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D1",
+          "D2",
+          "C1",
+          "C3",
+          "B1",
+          "B2"
+        ],
+        "roads": [
+          "D2",
+          "B1"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C3",
+        "x": 5,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D2",
+          "D3",
+          "C2",
+          "C4",
+          "B2",
+          "B3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C4",
+        "x": 7,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D3",
+          "D4",
+          "C3",
+          "C5",
+          "B3",
+          "B4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C5",
+        "x": 9,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D4",
+          "D5",
+          "C4",
+          "C6",
+          "B4",
+          "B5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C6",
+        "x": 11,
+        "y": 8,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D5",
+          "D6",
+          "C5",
+          "C7",
+          "B5",
+          "B6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C7",
+        "x": 13,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D6",
+          "D7",
+          "C6",
+          "C8",
+          "B6",
+          "B7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C8",
+        "x": 15,
+        "y": 8,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D7",
+          "D8",
+          "C7",
+          "C9",
+          "B7",
+          "B8"
+        ],
+        "roads": [
+          "C9",
+          "B7"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C9",
+        "x": 17,
+        "y": 8,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D8",
+          "D9",
+          "C8",
+          "C10",
+          "B8",
+          "B9"
+        ],
+        "roads": [
+          "D9",
+          "C8"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C10",
+        "x": 19,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D9",
+          "D10",
+          "C9",
+          "C11",
+          "B9",
+          "B10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C11",
+        "x": 21,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D10",
+          "D11",
+          "C10",
+          "C12",
+          "B10",
+          "B11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C12",
+        "x": 23,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D11",
+          "D12",
+          "C11",
+          "C13",
+          "B11",
+          "B12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C13",
+        "x": 25,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D12",
+          "D13",
+          "C12",
+          "B12",
+          "B13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B0",
+        "x": 0,
+        "y": 9,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C1",
+          "B1",
+          "A1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B1",
+        "x": 2,
+        "y": 9,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C1",
+          "C2",
+          "B0",
+          "B2",
+          "A1",
+          "A2"
+        ],
+        "roads": [
+          "C2",
+          "A2"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B2",
+        "x": 4,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C2",
+          "C3",
+          "B1",
+          "B3",
+          "A2",
+          "A3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B3",
+        "x": 6,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C3",
+          "C4",
+          "B2",
+          "B4",
+          "A3",
+          "A4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B4",
+        "x": 8,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C4",
+          "C5",
+          "B3",
+          "B5",
+          "A4",
+          "A5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B5",
+        "x": 10,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C5",
+          "C6",
+          "B4",
+          "B6",
+          "A5",
+          "A6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B6",
+        "x": 12,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C6",
+          "C7",
+          "B5",
+          "B7",
+          "A6",
+          "A7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B7",
+        "x": 14,
+        "y": 9,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C7",
+          "C8",
+          "B6",
+          "B8",
+          "A7",
+          "A8"
+        ],
+        "roads": [
+          "C8",
+          "A7"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B8",
+        "x": 16,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C8",
+          "C9",
+          "B7",
+          "B9",
+          "A8",
+          "A9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B9",
+        "x": 18,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C9",
+          "C10",
+          "B8",
+          "B10",
+          "A9",
+          "A10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B10",
+        "x": 20,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C10",
+          "C11",
+          "B9",
+          "B11",
+          "A10",
+          "A11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B11",
+        "x": 22,
+        "y": 9,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "C11",
+          "C12",
+          "B10",
+          "B12",
+          "A11",
+          "A12"
+        ],
+        "roads": [
+          "A12"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B12",
+        "x": 24,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C12",
+          "C13",
+          "B11",
+          "B13",
+          "A12",
+          "A13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B13",
+        "x": 26,
+        "y": 9,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C13",
+          "B12",
+          "A13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A1",
+        "x": 1,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B0",
+          "B1",
+          "A2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A2",
+        "x": 3,
+        "y": 10,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B1",
+          "B2",
+          "A1",
+          "A3"
+        ],
+        "roads": [
+          "B1"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A3",
+        "x": 5,
+        "y": 10,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B2",
+          "B3",
+          "A2",
+          "A4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A4",
+        "x": 7,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B3",
+          "B4",
+          "A3",
+          "A5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A5",
+        "x": 9,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B4",
+          "B5",
+          "A4",
+          "A6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A6",
+        "x": 11,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B5",
+          "B6",
+          "A5",
+          "A7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A7",
+        "x": 13,
+        "y": 10,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B6",
+          "B7",
+          "A6",
+          "A8"
+        ],
+        "roads": [
+          "B7"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A8",
+        "x": 15,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B7",
+          "B8",
+          "A7",
+          "A9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A9",
+        "x": 17,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B8",
+          "B9",
+          "A8",
+          "A10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A10",
+        "x": 19,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B9",
+          "B10",
+          "A9",
+          "A11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A11",
+        "x": 21,
+        "y": 10,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B10",
+          "B11",
+          "A10",
+          "A12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A12",
+        "x": 23,
+        "y": 10,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B11",
+          "B12",
+          "A11",
+          "A13"
+        ],
+        "roads": [
+          "B11"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A13",
+        "x": 25,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B12",
+          "B13",
+          "A12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      }
+    ]
+  },
+  {
+    "sector": 11,
+    "file": "Sector_11_v2.jpg",
+    "width": 2952,
+    "height": 1968,
+    "yards": 50,
+    "walls": [
+      [
+        "J5",
+        "K5"
+      ],
+      [
+        "J5",
+        "K6"
+      ],
+      [
+        "E5",
+        "D4"
+      ],
+      [
+        "E5",
+        "D5"
+      ],
+      [
+        "E6",
+        "D5"
+      ]
+    ],
+    "cells": [
+      {
+        "h": "K1",
+        "x": 1,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K2",
+          "J0",
+          "J1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K2",
+        "x": 3,
+        "y": 0,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K1",
+          "K3",
+          "J1",
+          "J2"
+        ],
+        "roads": [
+          "J2"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K3",
+        "x": 5,
+        "y": 0,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K2",
+          "K4",
+          "J2",
+          "J3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K4",
+        "x": 7,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K3",
+          "K5",
+          "J3",
+          "J4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K5",
+        "x": 9,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K4",
+          "K6",
+          "J4",
+          "J5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [
+          "J5"
+        ]
+      },
+      {
+        "h": "K6",
+        "x": 11,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K5",
+          "K7",
+          "J5",
+          "J6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [
+          "J5"
+        ]
+      },
+      {
+        "h": "K7",
+        "x": 13,
+        "y": 0,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K6",
+          "K8",
+          "J6",
+          "J7"
+        ],
+        "roads": [
+          "J7"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K8",
+        "x": 15,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K7",
+          "K9",
+          "J7",
+          "J8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K9",
+        "x": 17,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K8",
+          "K10",
+          "J8",
+          "J9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K10",
+        "x": 19,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K9",
+          "K11",
+          "J9",
+          "J10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K11",
+        "x": 21,
+        "y": 0,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K10",
+          "K12",
+          "J10",
+          "J11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K12",
+        "x": 23,
+        "y": 0,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K11",
+          "K13",
+          "J11",
+          "J12"
+        ],
+        "roads": [
+          "J11"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "K13",
+        "x": 25,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K12",
+          "J12",
+          "J13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J0",
+        "x": 0,
+        "y": 1,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K1",
+          "J1",
+          "I1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J1",
+        "x": 2,
+        "y": 1,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K1",
+          "K2",
+          "J0",
+          "J2",
+          "I1",
+          "I2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J2",
+        "x": 4,
+        "y": 1,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K2",
+          "K3",
+          "J1",
+          "J3",
+          "I2",
+          "I3"
+        ],
+        "roads": [
+          "K2",
+          "J3"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J3",
+        "x": 6,
+        "y": 1,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K3",
+          "K4",
+          "J2",
+          "J4",
+          "I3",
+          "I4"
+        ],
+        "roads": [
+          "J2",
+          "J4"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J4",
+        "x": 8,
+        "y": 1,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "K4",
+          "K5",
+          "J3",
+          "J5",
+          "I4",
+          "I5"
+        ],
+        "roads": [
+          "J3"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J5",
+        "x": 10,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K5",
+          "K6",
+          "J4",
+          "J6",
+          "I5",
+          "I6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [
+          "K5",
+          "K6"
+        ]
+      },
+      {
+        "h": "J6",
+        "x": 12,
+        "y": 1,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K6",
+          "K7",
+          "J5",
+          "J7",
+          "I6",
+          "I7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J7",
+        "x": 14,
+        "y": 1,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K7",
+          "K8",
+          "J6",
+          "J8",
+          "I7",
+          "I8"
+        ],
+        "roads": [
+          "K7",
+          "I8"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J8",
+        "x": 16,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K8",
+          "K9",
+          "J7",
+          "J9",
+          "I8",
+          "I9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J9",
+        "x": 18,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K9",
+          "K10",
+          "J8",
+          "J10",
+          "I9",
+          "I10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J10",
+        "x": 20,
+        "y": 1,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "K10",
+          "K11",
+          "J9",
+          "J11",
+          "I10",
+          "I11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J11",
+        "x": 22,
+        "y": 1,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K11",
+          "K12",
+          "J10",
+          "J12",
+          "I11",
+          "I12"
+        ],
+        "roads": [
+          "K12"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J12",
+        "x": 24,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K12",
+          "K13",
+          "J11",
+          "J13",
+          "I12",
+          "I13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "J13",
+        "x": 26,
+        "y": 1,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K13",
+          "J12",
+          "I13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I1",
+        "x": 1,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J0",
+          "J1",
+          "I2",
+          "H0",
+          "H1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I2",
+        "x": 3,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J1",
+          "J2",
+          "I1",
+          "I3",
+          "H1",
+          "H2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I3",
+        "x": 5,
+        "y": 2,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J2",
+          "J3",
+          "I2",
+          "I4",
+          "H2",
+          "H3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I4",
+        "x": 7,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J3",
+          "J4",
+          "I3",
+          "I5",
+          "H3",
+          "H4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I5",
+        "x": 9,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J4",
+          "J5",
+          "I4",
+          "I6",
+          "H4",
+          "H5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I6",
+        "x": 11,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J5",
+          "J6",
+          "I5",
+          "I7",
+          "H5",
+          "H6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I7",
+        "x": 13,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J6",
+          "J7",
+          "I6",
+          "I8",
+          "H6",
+          "H7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I8",
+        "x": 15,
+        "y": 2,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J7",
+          "J8",
+          "I7",
+          "I9",
+          "H7",
+          "H8"
+        ],
+        "roads": [
+          "J7",
+          "H7"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I9",
+        "x": 17,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J8",
+          "J9",
+          "I8",
+          "I10",
+          "H8",
+          "H9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I10",
+        "x": 19,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J9",
+          "J10",
+          "I9",
+          "I11",
+          "H9",
+          "H10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I11",
+        "x": 21,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J10",
+          "J11",
+          "I10",
+          "I12",
+          "H10",
+          "H11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I12",
+        "x": 23,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J11",
+          "J12",
+          "I11",
+          "I13",
+          "H11",
+          "H12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "I13",
+        "x": 25,
+        "y": 2,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J12",
+          "J13",
+          "I12",
+          "H12",
+          "H13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H0",
+        "x": 0,
+        "y": 3,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I1",
+          "H1",
+          "G1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H1",
+        "x": 2,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I1",
+          "I2",
+          "H0",
+          "H2",
+          "G1",
+          "G2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H2",
+        "x": 4,
+        "y": 3,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I2",
+          "I3",
+          "H1",
+          "H3",
+          "G2",
+          "G3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H3",
+        "x": 6,
+        "y": 3,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I3",
+          "I4",
+          "H2",
+          "H4",
+          "G3",
+          "G4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H4",
+        "x": 8,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I4",
+          "I5",
+          "H3",
+          "H5",
+          "G4",
+          "G5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H5",
+        "x": 10,
+        "y": 3,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "I5",
+          "I6",
+          "H4",
+          "H6",
+          "G5",
+          "G6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H6",
+        "x": 12,
+        "y": 3,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I6",
+          "I7",
+          "H5",
+          "H7",
+          "G6",
+          "G7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H7",
+        "x": 14,
+        "y": 3,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I7",
+          "I8",
+          "H6",
+          "H8",
+          "G7",
+          "G8"
+        ],
+        "roads": [
+          "I8",
+          "G7"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H8",
+        "x": 16,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I8",
+          "I9",
+          "H7",
+          "H9",
+          "G8",
+          "G9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H9",
+        "x": 18,
+        "y": 3,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I9",
+          "I10",
+          "H8",
+          "H10",
+          "G9",
+          "G10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H10",
+        "x": 20,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I10",
+          "I11",
+          "H9",
+          "H11",
+          "G10",
+          "G11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H11",
+        "x": 22,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I11",
+          "I12",
+          "H10",
+          "H12",
+          "G11",
+          "G12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H12",
+        "x": 24,
+        "y": 3,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I12",
+          "I13",
+          "H11",
+          "H13",
+          "G12",
+          "G13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "H13",
+        "x": 26,
+        "y": 3,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I13",
+          "H12",
+          "G13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G1",
+        "x": 1,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H0",
+          "H1",
+          "G2",
+          "F0",
+          "F1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G2",
+        "x": 3,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H1",
+          "H2",
+          "G1",
+          "G3",
+          "F1",
+          "F2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G3",
+        "x": 5,
+        "y": 4,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "H2",
+          "H3",
+          "G2",
+          "G4",
+          "F2",
+          "F3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G4",
+        "x": 7,
+        "y": 4,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H3",
+          "H4",
+          "G3",
+          "G5",
+          "F3",
+          "F4"
+        ],
+        "roads": [
+          "F3",
+          "G5"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G5",
+        "x": 9,
+        "y": 4,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H4",
+          "H5",
+          "G4",
+          "G6",
+          "F4",
+          "F5"
+        ],
+        "roads": [
+          "G4",
+          "G6"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G6",
+        "x": 11,
+        "y": 4,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H5",
+          "H6",
+          "G5",
+          "G7",
+          "F5",
+          "F6"
+        ],
+        "roads": [
+          "G5",
+          "G7"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G7",
+        "x": 13,
+        "y": 4,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H6",
+          "H7",
+          "G6",
+          "G8",
+          "F6",
+          "F7"
+        ],
+        "roads": [
+          "H7",
+          "F7",
+          "G6"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G8",
+        "x": 15,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H7",
+          "H8",
+          "G7",
+          "G9",
+          "F7",
+          "F8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G9",
+        "x": 17,
+        "y": 4,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H8",
+          "H9",
+          "G8",
+          "G10",
+          "F8",
+          "F9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G10",
+        "x": 19,
+        "y": 4,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H9",
+          "H10",
+          "G9",
+          "G11",
+          "F9",
+          "F10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G11",
+        "x": 21,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H10",
+          "H11",
+          "G10",
+          "G12",
+          "F10",
+          "F11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G12",
+        "x": 23,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H11",
+          "H12",
+          "G11",
+          "G13",
+          "F11",
+          "F12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "G13",
+        "x": 25,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H12",
+          "H13",
+          "G12",
+          "F12",
+          "F13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F0",
+        "x": 0,
+        "y": 5,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G1",
+          "F1",
+          "E1"
+        ],
+        "roads": [
+          "F1"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F1",
+        "x": 2,
+        "y": 5,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G1",
+          "G2",
+          "F0",
+          "F2",
+          "E1",
+          "E2"
+        ],
+        "roads": [
+          "F0",
+          "F2"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F2",
+        "x": 4,
+        "y": 5,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G2",
+          "G3",
+          "F1",
+          "F3",
+          "E2",
+          "E3"
+        ],
+        "roads": [
+          "F1",
+          "F3"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F3",
+        "x": 6,
+        "y": 5,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G3",
+          "G4",
+          "F2",
+          "F4",
+          "E3",
+          "E4"
+        ],
+        "roads": [
+          "F2",
+          "G4"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F4",
+        "x": 8,
+        "y": 5,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G4",
+          "G5",
+          "F3",
+          "F5",
+          "E4",
+          "E5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F5",
+        "x": 10,
+        "y": 5,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "G5",
+          "G6",
+          "F4",
+          "F6",
+          "E5",
+          "E6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F6",
+        "x": 12,
+        "y": 5,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G6",
+          "G7",
+          "F5",
+          "F7",
+          "E6",
+          "E7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F7",
+        "x": 14,
+        "y": 5,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G7",
+          "G8",
+          "F6",
+          "F8",
+          "E7",
+          "E8"
+        ],
+        "roads": [
+          "G7",
+          "E8"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F8",
+        "x": 16,
+        "y": 5,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G8",
+          "G9",
+          "F7",
+          "F9",
+          "E8",
+          "E9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F9",
+        "x": 18,
+        "y": 5,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G9",
+          "G10",
+          "F8",
+          "F10",
+          "E9",
+          "E10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F10",
+        "x": 20,
+        "y": 5,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G10",
+          "G11",
+          "F9",
+          "F11",
+          "E10",
+          "E11"
+        ],
+        "roads": [
+          "E10",
+          "F11"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F11",
+        "x": 22,
+        "y": 5,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G11",
+          "G12",
+          "F10",
+          "F12",
+          "E11",
+          "E12"
+        ],
+        "roads": [
+          "F10",
+          "F12"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F12",
+        "x": 24,
+        "y": 5,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G12",
+          "G13",
+          "F11",
+          "F13",
+          "E12",
+          "E13"
+        ],
+        "roads": [
+          "F11",
+          "F13"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "F13",
+        "x": 26,
+        "y": 5,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G13",
+          "F12",
+          "E13"
+        ],
+        "roads": [
+          "F12"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E1",
+        "x": 1,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F0",
+          "F1",
+          "E2",
+          "D0",
+          "D1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E2",
+        "x": 3,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F1",
+          "F2",
+          "E1",
+          "E3",
+          "D1",
+          "D2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E3",
+        "x": 5,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F2",
+          "F3",
+          "E2",
+          "E4",
+          "D2",
+          "D3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E4",
+        "x": 7,
+        "y": 6,
+        "half": false,
+        "ground": "stone",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F3",
+          "F4",
+          "E3",
+          "E5",
+          "D3",
+          "D4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E5",
+        "x": 9,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F4",
+          "F5",
+          "E4",
+          "E6",
+          "D4",
+          "D5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [
+          "D4",
+          "D5"
+        ]
+      },
+      {
+        "h": "E6",
+        "x": 11,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F5",
+          "F6",
+          "E5",
+          "E7",
+          "D5",
+          "D6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [
+          "D5"
+        ]
+      },
+      {
+        "h": "E7",
+        "x": 13,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F6",
+          "F7",
+          "E6",
+          "E8",
+          "D6",
+          "D7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E8",
+        "x": 15,
+        "y": 6,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F7",
+          "F8",
+          "E7",
+          "E9",
+          "D7",
+          "D8"
+        ],
+        "roads": [
+          "F7",
+          "D8"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E9",
+        "x": 17,
+        "y": 6,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F8",
+          "F9",
+          "E8",
+          "E10",
+          "D8",
+          "D9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E10",
+        "x": 19,
+        "y": 6,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F9",
+          "F10",
+          "E9",
+          "E11",
+          "D9",
+          "D10"
+        ],
+        "roads": [
+          "D9",
+          "F10"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E11",
+        "x": 21,
+        "y": 6,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "F10",
+          "F11",
+          "E10",
+          "E12",
+          "D10",
+          "D11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E12",
+        "x": 23,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F11",
+          "F12",
+          "E11",
+          "E13",
+          "D11",
+          "D12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "E13",
+        "x": 25,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F12",
+          "F13",
+          "E12",
+          "D12",
+          "D13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D0",
+        "x": 0,
+        "y": 7,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E1",
+          "D1",
+          "C1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D1",
+        "x": 2,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E1",
+          "E2",
+          "D0",
+          "D2",
+          "C1",
+          "C2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D2",
+        "x": 4,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E2",
+          "E3",
+          "D1",
+          "D3",
+          "C2",
+          "C3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D3",
+        "x": 6,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E3",
+          "E4",
+          "D2",
+          "D4",
+          "C3",
+          "C4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D4",
+        "x": 8,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E4",
+          "E5",
+          "D3",
+          "D5",
+          "C4",
+          "C5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [
+          "E5"
+        ]
+      },
+      {
+        "h": "D5",
+        "x": 10,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E5",
+          "E6",
+          "D4",
+          "D6",
+          "C5",
+          "C6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "h": "D6",
+        "x": 12,
+        "y": 7,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E6",
+          "E7",
+          "D5",
+          "D7",
+          "C6",
+          "C7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D7",
+        "x": 14,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E7",
+          "E8",
+          "D6",
+          "D8",
+          "C7",
+          "C8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D8",
+        "x": 16,
+        "y": 7,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E8",
+          "E9",
+          "D7",
+          "D9",
+          "C8",
+          "C9"
+        ],
+        "roads": [
+          "E8",
+          "C8",
+          "D9"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D9",
+        "x": 18,
+        "y": 7,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E9",
+          "E10",
+          "D8",
+          "D10",
+          "C9",
+          "C10"
+        ],
+        "roads": [
+          "D8",
+          "E10"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D10",
+        "x": 20,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E10",
+          "E11",
+          "D9",
+          "D11",
+          "C10",
+          "C11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D11",
+        "x": 22,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E11",
+          "E12",
+          "D10",
+          "D12",
+          "C11",
+          "C12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D12",
+        "x": 24,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E12",
+          "E13",
+          "D11",
+          "D13",
+          "C12",
+          "C13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "D13",
+        "x": 26,
+        "y": 7,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E13",
+          "D12",
+          "C13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C1",
+        "x": 1,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D0",
+          "D1",
+          "C2",
+          "B0",
+          "B1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C2",
+        "x": 3,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D1",
+          "D2",
+          "C1",
+          "C3",
+          "B1",
+          "B2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C3",
+        "x": 5,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D2",
+          "D3",
+          "C2",
+          "C4",
+          "B2",
+          "B3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C4",
+        "x": 7,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D3",
+          "D4",
+          "C3",
+          "C5",
+          "B3",
+          "B4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C5",
+        "x": 9,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D4",
+          "D5",
+          "C4",
+          "C6",
+          "B4",
+          "B5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C6",
+        "x": 11,
+        "y": 8,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D5",
+          "D6",
+          "C5",
+          "C7",
+          "B5",
+          "B6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C7",
+        "x": 13,
+        "y": 8,
+        "half": false,
+        "ground": "dense",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D6",
+          "D7",
+          "C6",
+          "C8",
+          "B6",
+          "B7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C8",
+        "x": 15,
+        "y": 8,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D7",
+          "D8",
+          "C7",
+          "C9",
+          "B7",
+          "B8"
+        ],
+        "roads": [
+          "D8",
+          "B7"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C9",
+        "x": 17,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D8",
+          "D9",
+          "C8",
+          "C10",
+          "B8",
+          "B9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C10",
+        "x": 19,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D9",
+          "D10",
+          "C9",
+          "C11",
+          "B9",
+          "B10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C11",
+        "x": 21,
+        "y": 8,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D10",
+          "D11",
+          "C10",
+          "C12",
+          "B10",
+          "B11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C12",
+        "x": 23,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D11",
+          "D12",
+          "C11",
+          "C13",
+          "B11",
+          "B12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "C13",
+        "x": 25,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D12",
+          "D13",
+          "C12",
+          "B12",
+          "B13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B0",
+        "x": 0,
+        "y": 9,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C1",
+          "B1",
+          "A1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B1",
+        "x": 2,
+        "y": 9,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C1",
+          "C2",
+          "B0",
+          "B2",
+          "A1",
+          "A2"
+        ],
+        "roads": [
+          "A2"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B2",
+        "x": 4,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C2",
+          "C3",
+          "B1",
+          "B3",
+          "A2",
+          "A3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B3",
+        "x": 6,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C3",
+          "C4",
+          "B2",
+          "B4",
+          "A3",
+          "A4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B4",
+        "x": 8,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C4",
+          "C5",
+          "B3",
+          "B5",
+          "A4",
+          "A5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B5",
+        "x": 10,
+        "y": 9,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C5",
+          "C6",
+          "B4",
+          "B6",
+          "A5",
+          "A6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B6",
+        "x": 12,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C6",
+          "C7",
+          "B5",
+          "B7",
+          "A6",
+          "A7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B7",
+        "x": 14,
+        "y": 9,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C7",
+          "C8",
+          "B6",
+          "B8",
+          "A7",
+          "A8"
+        ],
+        "roads": [
+          "C8",
+          "A7"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B8",
+        "x": 16,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C8",
+          "C9",
+          "B7",
+          "B9",
+          "A8",
+          "A9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B9",
+        "x": 18,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C9",
+          "C10",
+          "B8",
+          "B10",
+          "A9",
+          "A10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B10",
+        "x": 20,
+        "y": 9,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C10",
+          "C11",
+          "B9",
+          "B11",
+          "A10",
+          "A11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B11",
+        "x": 22,
+        "y": 9,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C11",
+          "C12",
+          "B10",
+          "B12",
+          "A11",
+          "A12"
+        ],
+        "roads": [
+          "A12"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B12",
+        "x": 24,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C12",
+          "C13",
+          "B11",
+          "B13",
+          "A12",
+          "A13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "B13",
+        "x": 26,
+        "y": 9,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C13",
+          "B12",
+          "A13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A1",
+        "x": 1,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B0",
+          "B1",
+          "A2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A2",
+        "x": 3,
+        "y": 10,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B1",
+          "B2",
+          "A1",
+          "A3"
+        ],
+        "roads": [
+          "B1"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A3",
+        "x": 5,
+        "y": 10,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B2",
+          "B3",
+          "A2",
+          "A4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A4",
+        "x": 7,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B3",
+          "B4",
+          "A3",
+          "A5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A5",
+        "x": 9,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B4",
+          "B5",
+          "A4",
+          "A6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A6",
+        "x": 11,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B5",
+          "B6",
+          "A5",
+          "A7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A7",
+        "x": 13,
+        "y": 10,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B6",
+          "B7",
+          "A6",
+          "A8"
+        ],
+        "roads": [
+          "B7"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A8",
+        "x": 15,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B7",
+          "B8",
+          "A7",
+          "A9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A9",
+        "x": 17,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B8",
+          "B9",
+          "A8",
+          "A10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A10",
+        "x": 19,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B9",
+          "B10",
+          "A9",
+          "A11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A11",
+        "x": 21,
+        "y": 10,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B10",
+          "B11",
+          "A10",
+          "A12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A12",
+        "x": 23,
+        "y": 10,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B11",
+          "B12",
+          "A11",
+          "A13"
+        ],
+        "roads": [
+          "B11"
+        ],
+        "trails": [],
+        "walls": []
+      },
+      {
+        "h": "A13",
+        "x": 25,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B12",
+          "B13",
+          "A12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": []
+      }
+    ]
+  },
+  {
+    "sector": 41,
+    "file": "Sector_41_v9.jpg",
+    "width": 2952,
+    "height": 1968,
+    "yards": 50,
+    "walls": [],
+    "treeLines": [
+      [
+        "F1",
+        "G1"
+      ],
+      [
+        "F1",
+        "G2"
+      ],
+      [
+        "F1",
+        "E1"
+      ],
+      [
+        "F1",
+        "E2"
+      ],
+      [
+        "F2",
+        "G2"
+      ],
+      [
+        "F2",
+        "G3"
+      ],
+      [
+        "F2",
+        "E2"
+      ],
+      [
+        "F2",
+        "E3"
+      ],
+      [
+        "J7",
+        "I7"
+      ],
+      [
+        "J7",
+        "I8"
+      ],
+      [
+        "J8",
+        "I9"
+      ],
+      [
+        "J9",
+        "I9"
+      ],
+      [
+        "A10",
+        "B9"
+      ],
+      [
+        "A10",
+        "B10"
+      ],
+      [
+        "A11",
+        "B10"
+      ],
+      [
+        "A11",
+        "B11"
+      ]
+    ],
+    "cells": [
+      {
+        "h": "K1",
+        "x": 1,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K2",
+          "J0",
+          "J1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "K2",
+        "x": 3,
+        "y": 0,
+        "half": true,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K1",
+          "K3",
+          "J1",
+          "J2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "K3",
+        "x": 5,
+        "y": 0,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K2",
+          "K4",
+          "J2",
+          "J3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "K4",
+        "x": 7,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K3",
+          "K5",
+          "J3",
+          "J4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "K5",
+        "x": 9,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K4",
+          "K6",
+          "J4",
+          "J5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "K6",
+        "x": 11,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K5",
+          "K7",
+          "J5",
+          "J6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "K7",
+        "x": 13,
+        "y": 0,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K6",
+          "K8",
+          "J6",
+          "J7"
+        ],
+        "roads": [
+          "J6"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "K8",
+        "x": 15,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K7",
+          "K9",
+          "J7",
+          "J8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "K9",
+        "x": 17,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K8",
+          "K10",
+          "J8",
+          "J9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "K10",
+        "x": 19,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K9",
+          "K11",
+          "J9",
+          "J10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "K11",
+        "x": 21,
+        "y": 0,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K10",
+          "K12",
+          "J10",
+          "J11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "K12",
+        "x": 23,
+        "y": 0,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K11",
+          "K13",
+          "J11",
+          "J12"
+        ],
+        "roads": [
+          "J12"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "K13",
+        "x": 25,
+        "y": 0,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K12",
+          "J12",
+          "J13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "J0",
+        "x": 0,
+        "y": 1,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K1",
+          "J1",
+          "I1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "J1",
+        "x": 2,
+        "y": 1,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K1",
+          "K2",
+          "J0",
+          "J2",
+          "I1",
+          "I2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "J2",
+        "x": 4,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K2",
+          "K3",
+          "J1",
+          "J3",
+          "I2",
+          "I3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "J3",
+        "x": 6,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K3",
+          "K4",
+          "J2",
+          "J4",
+          "I3",
+          "I4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "J4",
+        "x": 8,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K4",
+          "K5",
+          "J3",
+          "J5",
+          "I4",
+          "I5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "J5",
+        "x": 10,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K5",
+          "K6",
+          "J4",
+          "J6",
+          "I5",
+          "I6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "J6",
+        "x": 12,
+        "y": 1,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K6",
+          "K7",
+          "J5",
+          "J7",
+          "I6",
+          "I7"
+        ],
+        "roads": [
+          "I6",
+          "K7",
+          "I7"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "J7",
+        "x": 14,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K7",
+          "K8",
+          "J6",
+          "J8",
+          "I7",
+          "I8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "I7",
+          "I8"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "J8",
+        "x": 16,
+        "y": 1,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K8",
+          "K9",
+          "J7",
+          "J9",
+          "I8",
+          "I9"
+        ],
+        "roads": [
+          "I8",
+          "J9"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "I9"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "J9",
+        "x": 18,
+        "y": 1,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "K9",
+          "K10",
+          "J8",
+          "J10",
+          "I9",
+          "I10"
+        ],
+        "roads": [
+          "J8"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "I9"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "J10",
+        "x": 20,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K10",
+          "K11",
+          "J9",
+          "J11",
+          "I10",
+          "I11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "J11",
+        "x": 22,
+        "y": 1,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K11",
+          "K12",
+          "J10",
+          "J12",
+          "I11",
+          "I12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "J12",
+        "x": 24,
+        "y": 1,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K12",
+          "K13",
+          "J11",
+          "J13",
+          "I12",
+          "I13"
+        ],
+        "roads": [
+          "I13",
+          "K12"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "J13",
+        "x": 26,
+        "y": 1,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "K13",
+          "J12",
+          "I13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "I1",
+        "x": 1,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J0",
+          "J1",
+          "I2",
+          "H0",
+          "H1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "I2",
+        "x": 3,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J1",
+          "J2",
+          "I1",
+          "I3",
+          "H1",
+          "H2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "I3",
+        "x": 5,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J2",
+          "J3",
+          "I2",
+          "I4",
+          "H2",
+          "H3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "I4",
+        "x": 7,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J3",
+          "J4",
+          "I3",
+          "I5",
+          "H3",
+          "H4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "I5",
+        "x": 9,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J4",
+          "J5",
+          "I4",
+          "I6",
+          "H4",
+          "H5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "I6",
+        "x": 11,
+        "y": 2,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "J5",
+          "J6",
+          "I5",
+          "I7",
+          "H5",
+          "H6"
+        ],
+        "roads": [
+          "H5",
+          "J6"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "I7",
+        "x": 13,
+        "y": 2,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J6",
+          "J7",
+          "I6",
+          "I8",
+          "H6",
+          "H7"
+        ],
+        "roads": [
+          "H7",
+          "J6"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "J7"
+        ],
+        "coveredRoad": true
+      },
+      {
+        "h": "I8",
+        "x": 15,
+        "y": 2,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "J7",
+          "J8",
+          "I7",
+          "I9",
+          "H7",
+          "H8"
+        ],
+        "roads": [
+          "H7",
+          "J8"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "J7"
+        ],
+        "coveredRoad": true
+      },
+      {
+        "h": "I9",
+        "x": 17,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J8",
+          "J9",
+          "I8",
+          "I10",
+          "H8",
+          "H9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "J8",
+          "J9"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "I10",
+        "x": 19,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J9",
+          "J10",
+          "I9",
+          "I11",
+          "H9",
+          "H10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "I11",
+        "x": 21,
+        "y": 2,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J10",
+          "J11",
+          "I10",
+          "I12",
+          "H10",
+          "H11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "I12",
+        "x": 23,
+        "y": 2,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J11",
+          "J12",
+          "I11",
+          "I13",
+          "H11",
+          "H12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "I13",
+        "x": 25,
+        "y": 2,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "J12",
+          "J13",
+          "I12",
+          "H12",
+          "H13"
+        ],
+        "roads": [
+          "H12",
+          "J12"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "H0",
+        "x": 0,
+        "y": 3,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I1",
+          "H1",
+          "G1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "H1",
+        "x": 2,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I1",
+          "I2",
+          "H0",
+          "H2",
+          "G1",
+          "G2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "H2",
+        "x": 4,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I2",
+          "I3",
+          "H1",
+          "H3",
+          "G2",
+          "G3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "H3",
+        "x": 6,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I3",
+          "I4",
+          "H2",
+          "H4",
+          "G3",
+          "G4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "H4",
+        "x": 8,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I4",
+          "I5",
+          "H3",
+          "H5",
+          "G4",
+          "G5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "H5",
+        "x": 10,
+        "y": 3,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I5",
+          "I6",
+          "H4",
+          "H6",
+          "G5",
+          "G6"
+        ],
+        "roads": [
+          "G5",
+          "I6"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "H6",
+        "x": 12,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I6",
+          "I7",
+          "H5",
+          "H7",
+          "G6",
+          "G7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "H7",
+        "x": 14,
+        "y": 3,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I7",
+          "I8",
+          "H6",
+          "H8",
+          "G7",
+          "G8"
+        ],
+        "roads": [
+          "G7",
+          "I7",
+          "I8"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "H8",
+        "x": 16,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I8",
+          "I9",
+          "H7",
+          "H9",
+          "G8",
+          "G9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "H9",
+        "x": 18,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I9",
+          "I10",
+          "H8",
+          "H10",
+          "G9",
+          "G10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "H10",
+        "x": 20,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I10",
+          "I11",
+          "H9",
+          "H11",
+          "G10",
+          "G11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "H11",
+        "x": 22,
+        "y": 3,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I11",
+          "I12",
+          "H10",
+          "H12",
+          "G11",
+          "G12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "H12",
+        "x": 24,
+        "y": 3,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I12",
+          "I13",
+          "H11",
+          "H13",
+          "G12",
+          "G13"
+        ],
+        "roads": [
+          "G12",
+          "I13"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "H13",
+        "x": 26,
+        "y": 3,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "I13",
+          "H12",
+          "G13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "G1",
+        "x": 1,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H0",
+          "H1",
+          "G2",
+          "F0",
+          "F1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "F1"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "G2",
+        "x": 3,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H1",
+          "H2",
+          "G1",
+          "G3",
+          "F1",
+          "F2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "F1",
+          "F2"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "G3",
+        "x": 5,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H2",
+          "H3",
+          "G2",
+          "G4",
+          "F2",
+          "F3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "F2"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "G4",
+        "x": 7,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H3",
+          "H4",
+          "G3",
+          "G5",
+          "F3",
+          "F4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "G5",
+        "x": 9,
+        "y": 4,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H4",
+          "H5",
+          "G4",
+          "G6",
+          "F4",
+          "F5"
+        ],
+        "roads": [
+          "F4",
+          "H5"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "G6",
+        "x": 11,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H5",
+          "H6",
+          "G5",
+          "G7",
+          "F5",
+          "F6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "G7",
+        "x": 13,
+        "y": 4,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "H6",
+          "H7",
+          "G6",
+          "G8",
+          "F6",
+          "F7"
+        ],
+        "roads": [
+          "F6",
+          "H7"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "G8",
+        "x": 15,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H7",
+          "H8",
+          "G7",
+          "G9",
+          "F7",
+          "F8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "G9",
+        "x": 17,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H8",
+          "H9",
+          "G8",
+          "G10",
+          "F8",
+          "F9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "G10",
+        "x": 19,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H9",
+          "H10",
+          "G9",
+          "G11",
+          "F9",
+          "F10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "G11",
+        "x": 21,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H10",
+          "H11",
+          "G10",
+          "G12",
+          "F10",
+          "F11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "G12",
+        "x": 23,
+        "y": 4,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H11",
+          "H12",
+          "G11",
+          "G13",
+          "F11",
+          "F12"
+        ],
+        "roads": [
+          "F11",
+          "H12"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "G13",
+        "x": 25,
+        "y": 4,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "H12",
+          "H13",
+          "G12",
+          "F12",
+          "F13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "F0",
+        "x": 0,
+        "y": 5,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G1",
+          "F1",
+          "E1"
+        ],
+        "roads": [
+          "F1"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "F1",
+        "x": 2,
+        "y": 5,
+        "half": false,
+        "ground": "lined",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G1",
+          "G2",
+          "F0",
+          "F2",
+          "E1",
+          "E2"
+        ],
+        "roads": [
+          "F0",
+          "F2"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "G1",
+          "G2",
+          "E1",
+          "E2"
+        ],
+        "coveredRoad": true
+      },
+      {
+        "h": "F2",
+        "x": 4,
+        "y": 5,
+        "half": false,
+        "ground": "lined",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G2",
+          "G3",
+          "F1",
+          "F3",
+          "E2",
+          "E3"
+        ],
+        "roads": [
+          "F1",
+          "F3"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "G2",
+          "G3",
+          "E2",
+          "E3"
+        ],
+        "coveredRoad": true
+      },
+      {
+        "h": "F3",
+        "x": 6,
+        "y": 5,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "G3",
+          "G4",
+          "F2",
+          "F4",
+          "E3",
+          "E4"
+        ],
+        "roads": [
+          "F2",
+          "F4",
+          "E4"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "F4",
+        "x": 8,
+        "y": 5,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "G4",
+          "G5",
+          "F3",
+          "F5",
+          "E4",
+          "E5"
+        ],
+        "roads": [
+          "F3",
+          "F5",
+          "E4",
+          "G5"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "F5",
+        "x": 10,
+        "y": 5,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "G5",
+          "G6",
+          "F4",
+          "F6",
+          "E5",
+          "E6"
+        ],
+        "roads": [
+          "F4",
+          "F6"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "F6",
+        "x": 12,
+        "y": 5,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G6",
+          "G7",
+          "F5",
+          "F7",
+          "E6",
+          "E7"
+        ],
+        "roads": [
+          "F5",
+          "F7",
+          "G7"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "F7",
+        "x": 14,
+        "y": 5,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G7",
+          "G8",
+          "F6",
+          "F8",
+          "E7",
+          "E8"
+        ],
+        "roads": [
+          "F6",
+          "F8"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "F8",
+        "x": 16,
+        "y": 5,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "G8",
+          "G9",
+          "F7",
+          "F9",
+          "E8",
+          "E9"
+        ],
+        "roads": [
+          "F7",
+          "F9"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "F9",
+        "x": 18,
+        "y": 5,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G9",
+          "G10",
+          "F8",
+          "F10",
+          "E9",
+          "E10"
+        ],
+        "roads": [
+          "F8",
+          "F10"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "F10",
+        "x": 20,
+        "y": 5,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "G10",
+          "G11",
+          "F9",
+          "F11",
+          "E10",
+          "E11"
+        ],
+        "roads": [
+          "F9",
+          "F11"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "F11",
+        "x": 22,
+        "y": 5,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G11",
+          "G12",
+          "F10",
+          "F12",
+          "E11",
+          "E12"
+        ],
+        "roads": [
+          "F10",
+          "F12",
+          "G12"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "F12",
+        "x": 24,
+        "y": 5,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G12",
+          "G13",
+          "F11",
+          "F13",
+          "E12",
+          "E13"
+        ],
+        "roads": [
+          "F11",
+          "F13"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "F13",
+        "x": 26,
+        "y": 5,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "G13",
+          "F12",
+          "E13"
+        ],
+        "roads": [
+          "F12"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "E1",
+        "x": 1,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F0",
+          "F1",
+          "E2",
+          "D0",
+          "D1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "F1"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "E2",
+        "x": 3,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F1",
+          "F2",
+          "E1",
+          "E3",
+          "D1",
+          "D2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "F1",
+          "F2"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "E3",
+        "x": 5,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F2",
+          "F3",
+          "E2",
+          "E4",
+          "D2",
+          "D3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "F2"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "E4",
+        "x": 7,
+        "y": 6,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F3",
+          "F4",
+          "E3",
+          "E5",
+          "D3",
+          "D4"
+        ],
+        "roads": [
+          "D3",
+          "F4",
+          "F3",
+          "D4"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "E5",
+        "x": 9,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F4",
+          "F5",
+          "E4",
+          "E6",
+          "D4",
+          "D5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "E6",
+        "x": 11,
+        "y": 6,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F5",
+          "F6",
+          "E5",
+          "E7",
+          "D5",
+          "D6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "E7",
+        "x": 13,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F6",
+          "F7",
+          "E6",
+          "E8",
+          "D6",
+          "D7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "E8",
+        "x": 15,
+        "y": 6,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "F7",
+          "F8",
+          "E7",
+          "E9",
+          "D7",
+          "D8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "E9",
+        "x": 17,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F8",
+          "F9",
+          "E8",
+          "E10",
+          "D8",
+          "D9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "E10",
+        "x": 19,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F9",
+          "F10",
+          "E9",
+          "E11",
+          "D9",
+          "D10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "E11",
+        "x": 21,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F10",
+          "F11",
+          "E10",
+          "E12",
+          "D10",
+          "D11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "E12",
+        "x": 23,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F11",
+          "F12",
+          "E11",
+          "E13",
+          "D11",
+          "D12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "E13",
+        "x": 25,
+        "y": 6,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "F12",
+          "F13",
+          "E12",
+          "D12",
+          "D13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "D0",
+        "x": 0,
+        "y": 7,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E1",
+          "D1",
+          "C1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "D1",
+        "x": 2,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E1",
+          "E2",
+          "D0",
+          "D2",
+          "C1",
+          "C2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "D2",
+        "x": 4,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E2",
+          "E3",
+          "D1",
+          "D3",
+          "C2",
+          "C3"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "D3",
+        "x": 6,
+        "y": 7,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": true,
+        "neighbors": [
+          "E3",
+          "E4",
+          "D2",
+          "D4",
+          "C3",
+          "C4"
+        ],
+        "roads": [
+          "C3",
+          "E4"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "D4",
+        "x": 8,
+        "y": 7,
+        "half": false,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E4",
+          "E5",
+          "D3",
+          "D5",
+          "C4",
+          "C5"
+        ],
+        "roads": [
+          "E4",
+          "C5"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": true
+      },
+      {
+        "h": "D5",
+        "x": 10,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E5",
+          "E6",
+          "D4",
+          "D6",
+          "C5",
+          "C6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "D6",
+        "x": 12,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E6",
+          "E7",
+          "D5",
+          "D7",
+          "C6",
+          "C7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "D7",
+        "x": 14,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E7",
+          "E8",
+          "D6",
+          "D8",
+          "C7",
+          "C8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "D8",
+        "x": 16,
+        "y": 7,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E8",
+          "E9",
+          "D7",
+          "D9",
+          "C8",
+          "C9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "D9",
+        "x": 18,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E9",
+          "E10",
+          "D8",
+          "D10",
+          "C9",
+          "C10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "D10",
+        "x": 20,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E10",
+          "E11",
+          "D9",
+          "D11",
+          "C10",
+          "C11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "D11",
+        "x": 22,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E11",
+          "E12",
+          "D10",
+          "D12",
+          "C11",
+          "C12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "D12",
+        "x": 24,
+        "y": 7,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E12",
+          "E13",
+          "D11",
+          "D13",
+          "C12",
+          "C13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "D13",
+        "x": 26,
+        "y": 7,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "E13",
+          "D12",
+          "C13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "C1",
+        "x": 1,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D0",
+          "D1",
+          "C2",
+          "B0",
+          "B1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "C2",
+        "x": 3,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D1",
+          "D2",
+          "C1",
+          "C3",
+          "B1",
+          "B2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "C3",
+        "x": 5,
+        "y": 8,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D2",
+          "D3",
+          "C2",
+          "C4",
+          "B2",
+          "B3"
+        ],
+        "roads": [
+          "B2",
+          "D3"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "C4",
+        "x": 7,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D3",
+          "D4",
+          "C3",
+          "C5",
+          "B3",
+          "B4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "C5",
+        "x": 9,
+        "y": 8,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D4",
+          "D5",
+          "C4",
+          "C6",
+          "B4",
+          "B5"
+        ],
+        "roads": [
+          "D4",
+          "C6"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "C6",
+        "x": 11,
+        "y": 8,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D5",
+          "D6",
+          "C5",
+          "C7",
+          "B5",
+          "B6"
+        ],
+        "roads": [
+          "C5",
+          "B6"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "C7",
+        "x": 13,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D6",
+          "D7",
+          "C6",
+          "C8",
+          "B6",
+          "B7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "C8",
+        "x": 15,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D7",
+          "D8",
+          "C7",
+          "C9",
+          "B7",
+          "B8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "C9",
+        "x": 17,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D8",
+          "D9",
+          "C8",
+          "C10",
+          "B8",
+          "B9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "C10",
+        "x": 19,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D9",
+          "D10",
+          "C9",
+          "C11",
+          "B9",
+          "B10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "C11",
+        "x": 21,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D10",
+          "D11",
+          "C10",
+          "C12",
+          "B10",
+          "B11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "C12",
+        "x": 23,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D11",
+          "D12",
+          "C11",
+          "C13",
+          "B11",
+          "B12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "C13",
+        "x": 25,
+        "y": 8,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "D12",
+          "D13",
+          "C12",
+          "B12",
+          "B13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "B0",
+        "x": 0,
+        "y": 9,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C1",
+          "B1",
+          "A1"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "B1",
+        "x": 2,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C1",
+          "C2",
+          "B0",
+          "B2",
+          "A1",
+          "A2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "B2",
+        "x": 4,
+        "y": 9,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C2",
+          "C3",
+          "B1",
+          "B3",
+          "A2",
+          "A3"
+        ],
+        "roads": [
+          "A2",
+          "C3"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "B3",
+        "x": 6,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C3",
+          "C4",
+          "B2",
+          "B4",
+          "A3",
+          "A4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "B4",
+        "x": 8,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C4",
+          "C5",
+          "B3",
+          "B5",
+          "A4",
+          "A5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "B5",
+        "x": 10,
+        "y": 9,
+        "half": false,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C5",
+          "C6",
+          "B4",
+          "B6",
+          "A5",
+          "A6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "B6",
+        "x": 12,
+        "y": 9,
+        "half": false,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C6",
+          "C7",
+          "B5",
+          "B7",
+          "A6",
+          "A7"
+        ],
+        "roads": [
+          "C6",
+          "A7"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "B7",
+        "x": 14,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C7",
+          "C8",
+          "B6",
+          "B8",
+          "A7",
+          "A8"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "B8",
+        "x": 16,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C8",
+          "C9",
+          "B7",
+          "B9",
+          "A8",
+          "A9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "B9",
+        "x": 18,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C9",
+          "C10",
+          "B8",
+          "B10",
+          "A9",
+          "A10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "A10"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "B10",
+        "x": 20,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C10",
+          "C11",
+          "B9",
+          "B11",
+          "A10",
+          "A11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "A10",
+          "A11"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "B11",
+        "x": 22,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C11",
+          "C12",
+          "B10",
+          "B12",
+          "A11",
+          "A12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "A11"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "B12",
+        "x": 24,
+        "y": 9,
+        "half": false,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C12",
+          "C13",
+          "B11",
+          "B13",
+          "A12",
+          "A13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "B13",
+        "x": 26,
+        "y": 9,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "C13",
+          "B12",
+          "A13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "A1",
+        "x": 1,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B0",
+          "B1",
+          "A2"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "A2",
+        "x": 3,
+        "y": 10,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B1",
+          "B2",
+          "A1",
+          "A3"
+        ],
+        "roads": [
+          "B2"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "A3",
+        "x": 5,
+        "y": 10,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B2",
+          "B3",
+          "A2",
+          "A4"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "A4",
+        "x": 7,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B3",
+          "B4",
+          "A3",
+          "A5"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "A5",
+        "x": 9,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B4",
+          "B5",
+          "A4",
+          "A6"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "A6",
+        "x": 11,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B5",
+          "B6",
+          "A5",
+          "A7"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "A7",
+        "x": 13,
+        "y": 10,
+        "half": true,
+        "ground": "road",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B6",
+          "B7",
+          "A6",
+          "A8"
+        ],
+        "roads": [
+          "B6"
+        ],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "A8",
+        "x": 15,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B7",
+          "B8",
+          "A7",
+          "A9"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "A9",
+        "x": 17,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B8",
+          "B9",
+          "A8",
+          "A10"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "A10",
+        "x": 19,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B9",
+          "B10",
+          "A9",
+          "A11"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "B9",
+          "B10"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "A11",
+        "x": 21,
+        "y": 10,
+        "half": true,
+        "ground": "forest",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B10",
+          "B11",
+          "A10",
+          "A12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [
+          "B10",
+          "B11"
+        ],
+        "coveredRoad": false
+      },
+      {
+        "h": "A12",
+        "x": 23,
+        "y": 10,
+        "half": true,
+        "ground": "wood",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B11",
+          "B12",
+          "A11",
+          "A13"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      },
+      {
+        "h": "A13",
+        "x": 25,
+        "y": 10,
+        "half": true,
+        "ground": "field",
+        "level": 0,
+        "hut": false,
+        "neighbors": [
+          "B12",
+          "B13",
+          "A12"
+        ],
+        "roads": [],
+        "trails": [],
+        "walls": [],
+        "treeLines": [],
+        "coveredRoad": false
+      }
+    ]
+  }
+]

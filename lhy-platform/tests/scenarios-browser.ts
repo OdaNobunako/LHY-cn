@@ -1,0 +1,363 @@
+import { newTable } from '../packages/platform/table.ts'
+import { chromium } from 'playwright-core'
+import { once } from 'node:events'
+import { join } from 'node:path'
+import { mkdirSync, mkdtempSync } from 'node:fs'
+import assert from 'node:assert/strict'
+import { createApp } from '../server/http.ts'
+import { root } from '../tools/catalog.ts'
+const out = join(root, 'test-results')
+mkdirSync(out, { recursive: true })
+const app = createApp(mkdtempSync(join(out, 'missions-')))
+app.listen(0, '127.0.0.1')
+await once(app, 'listening')
+const addr = app.address()
+assert(addr && typeof addr !== 'string')
+const browser = await chromium.launch({ channel: 'chrome', headless: true })
+const page = await browser.newPage({ viewport: { width: 1366, height: 768 } })
+page.setDefaultTimeout(4000)
+const errors: string[] = []
+page.on('pageerror', (e) => {
+  console.error(e)
+  errors.push(e.message)
+})
+page.on('response', (r) => {
+  if (r.status() >= 400) errors.push(r.url())
+})
+const shot = async (name: string) => page.screenshot({ path: join(out, name + '.png'), fullPage: true })
+const click = (sel: string) => page.locator(sel).first().click()
+const wait = (sel: string) => page.waitForSelector(sel)
+const place = async (loc: string) => {
+  const [done] = await Promise.all([
+    page.waitForResponse((r) => r.url().includes('table/play')),
+    click('#tbArt [data-loc="' + loc + '"] polygon'),
+  ])
+  assert.equal(done.status(), 200)
+  await page.waitForLoadState('networkidle')
+}
+try {
+  await page.goto('http://127.0.0.1:' + addr.port)
+  await wait('#tbPanel [data-tb=round]')
+  await click('[data-exit-table]')
+  await click('[data-do=catalog]')
+  await click('[data-do=scenarios]')
+  await wait('#scPreview image')
+  await page.waitForLoadState('networkidle')
+  await shot('M01-preview')
+  await click('[data-scenario=M44]')
+  await wait('[data-start-table=M44]')
+  await shot('M44-preview')
+  await click('[data-start-table=M44]')
+  await click('[data-tb="fort/41:F4"]')
+  await page
+    .locator('#tbPanel')
+    .getByText(/秘密选择加固建筑 · 41:F4/)
+    .waitFor()
+  await click('[data-tb=deploy]')
+  await wait('[data-tb=ready]:enabled')
+  await shot('M44-setup')
+  await click('[data-tb=ready]')
+  await wait('[data-tb=round]')
+  await page.locator('#tbTurn').filter({ hasText: '苏军' }).waitFor()
+  await click('[data-exit-table]')
+  await click('[data-do=catalog]')
+  await click('[data-do=scenarios]')
+  await click('[data-scenario=M08]')
+  await wait('[data-start-table=M08]')
+  await page.waitForLoadState('networkidle')
+  await shot('M08-preview')
+  await page.setViewportSize({ width: 390, height: 844 })
+  await shot('M08-mobile')
+  assert(
+    await page.evaluate(() => {
+      const d = document.querySelector('dialog')!
+      return d.scrollWidth <= d.clientWidth
+    }),
+  )
+  await page.setViewportSize({ width: 1366, height: 768 })
+  await click('[data-start-table=M08]')
+  await wait('#tbArt [data-loc="3:K1"]')
+  await page.waitForLoadState('networkidle')
+  await shot('M08-start')
+  assert.equal(await page.locator('#tbArt [data-loc]').count(), 283)
+  await place('11:E4')
+  await page.reload()
+  await wait('#tbArt image[href*="Haupt"]')
+  await click('[data-tb=undo]')
+
+  await page.locator('#tbArt image[href*="Haupt"]').waitFor({ state: 'detached' })
+  await click('[data-exit-table]')
+  await click('[data-do=new]')
+  await click('[data-scenario=M01]')
+  await click('[data-start-table=M01]')
+  await wait('#tbArt [data-loc="11:E4"]')
+  for (const k of ['E4', 'E5', 'E6', 'F6', 'F7']) await place('11:' + k)
+  await shot('M01-setup')
+  await click('[data-tb=ready]')
+  await wait('[data-tb=round]')
+  assert.equal(await page.locator('#tbArt image[href*="counter"]').count(), 0)
+  await click('#tbArt [data-loc="11:F13"] polygon')
+  await click('#modal [data-tb^="enter/"]')
+  await wait('#tbArt image[href*="Lang"]')
+  await click('[data-tb=round]')
+  await page.locator('#tbTurn').filter({ hasText: '第 2 回合' }).waitFor()
+  await shot('M01-play')
+  await page.setViewportSize({ width: 390, height: 844 })
+  await shot('M01-mobile')
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
+  await page.setViewportSize({ width: 1366, height: 768 })
+  for (const mission of ['T01', 'T02', 'T03', 'T04', 'T05']) {
+    await click('#tabletop [data-do=new]')
+    await click('[data-mission=' + mission + ']')
+    await page.locator('.tbHead .tag').filter({ hasText: mission }).waitFor()
+    await wait('#tbPanel [data-tb=round]')
+    await page.waitForLoadState('networkidle')
+    if (mission === 'T02') {
+      await wait('.tbCurrent .tbStats')
+      assert.match(await page.locator('#tbStatus').innerText(), /伤亡差上限/)
+      await click('[data-tool=together]')
+      await wait('[data-tool=together][aria-pressed=true]')
+      await click('[data-tool=mode-move]')
+      await page.locator('#tbArt [data-loc="9:I2"] polygon').hover()
+      await wait('#tbTrace circle')
+      assert.equal(await page.locator('#tbTrace polyline').count(), 2)
+      await click('#tbArt [data-loc="9:I2"] polygon')
+      await wait('#modal [data-tb^="stack:move/"]')
+      await click('#modal [data-do=close]')
+      await click('[data-tool=together]')
+      await click('[data-tool=mode-HE]')
+      await page.locator('#tbArt [data-loc="9:H4"] polygon').hover()
+      await wait('#tbTrace circle')
+      assert.equal(await page.locator('#tbTrace polyline').count(), 2)
+      assert.match(await page.locator('#tbHint').innerText(), /总修正/)
+
+      await click('#tbArt [data-loc="9:H4"] polygon')
+      await click('#modal [data-tb^="HE/"]')
+      await page
+        .locator('#tbPanel')
+        .getByText(/已请求/)
+        .waitFor()
+      await wait('#tbPanel .markInfo [data-face^="US.FO."]')
+      await click('[data-tool=inspect]')
+      await click('#tbArt [data-loc="9:H4"] polygon')
+      await wait('#tbStack .markStack [data-face="US.B.Primary.Impact.png"]')
+      await wait('#tbStack .markStack [data-face^="Mkr_MDRM"]')
+      await click('#tbStack [data-tool=closeStack]')
+      await click('[data-tool=inspect]')
+    }
+    if (mission === 'T03') {
+      await click('[data-pick="US.Arm.A.1.2"]')
+      await click('[data-tool=mode-anti]')
+      await click('#tbArt [data-loc="3:G7"] polygon')
+      await click('#tbStack [data-tb^="anti/"]')
+      await page.locator('#tbPanel .tbNote').filter({ hasText: '反坦克' }).waitFor()
+      assert.equal(await page.locator('[data-tb=allMarks]').count(), 0)
+      await click('[data-tool=inspect]')
+      await click('#tbArt [data-loc="3:G7"] polygon')
+      await wait('#tbStack [data-face^="Mkr_ATDRM"]')
+      await click('#tbStack [data-tool=closeStack]')
+      await click('[data-tool=inspect]')
+    }
+    if (mission === 'T04') assert.match(await page.innerText('#tbPanel'), /苏军/)
+    if (mission === 'T05') {
+      await wait('#tbArt image[href="/assets/sector/41"]')
+      assert.equal(await page.locator('#tbArt [data-loc]').count(), 148)
+      await click('#tabletop [data-do=maps]')
+      await wait('#atlasMission [data-mission=T05]')
+      const original = page.url()
+      await click('#atlasMission [data-mission=T05]')
+      await page.waitForURL((url) => url.href !== original)
+      await wait('#tbArt [data-loc="41:F6"]')
+      await page.reload()
+      await wait('#tbArt image[href="/assets/sector/41"]')
+      await page.waitForLoadState('networkidle')
+    }
+    await shot(mission + '-battle')
+    await click('[data-tb=round]')
+    await page.waitForFunction(
+      () => !!document.querySelector('#tbTurn')?.textContent?.match(/第 2 回合|结束/),
+    )
+    assert.equal(await page.locator('#tbFlow span').count(), 7)
+    await click('[data-tool=tab-tbLog]')
+    await wait('#tbLog .judgeEntry')
+    assert.match(await page.innerText('#tbLog'), /胜负检查/)
+    assert.match(await page.innerText('#tbStatus'), /总得分/)
+    await click('#tbLog [data-tb=log]')
+    await wait('#modal .judgeEntry')
+    assert.match(await page.innerText('#modal'), /时间骰 D10/)
+
+    await wait('.tbEvent')
+    await click('#modal [data-do=close]')
+  }
+  await click('[data-exit-table]')
+  await click('[data-do=new]')
+  await click('[data-scenario=M01]')
+  await click('[data-ai-table=M01][data-ai=US]')
+  await wait('#tbPanel [data-tb=pass]')
+  assert.match(await page.innerText('#tbPanel'), /AI · 美军/)
+  await wait('#tbPanel [data-tb=round]')
+  await click('[data-tb=control]')
+  await click('#modal [data-tb="control/manual"]')
+  await page.locator('#tbPanel small').filter({ hasText: '已保存' }).first().waitFor()
+  await click('[data-tb=run]')
+  await wait('[data-tb=undo]:enabled')
+  await click('#tbPanel [data-tb=run]')
+  assert.equal(await page.innerText('#tbPanel [data-tb=run]'), 'AI 对打')
+  await click('[data-tb=undo]')
+  await wait('[data-tb=undo]:disabled')
+  await click('[data-tb=control]')
+  await click('#modal [data-tb="control/US"]')
+  await page.locator('#tbPanel small').filter({ hasText: 'AI · 美军' }).first().waitFor()
+  await page.reload()
+  await wait('#tbPanel [data-tb=pass]')
+  assert.match(await page.innerText('#tbPanel'), /AI · 美军/)
+
+  async function fixture(mission: string, actions: string[] = []) {
+    const data = { ...newTable(mission, 1), actions }
+    const base = 'http://127.0.0.1:' + (addr as { port: number }).port
+    const res = await page.request.post(base + '/api/table/import', { data })
+    assert.ok(res.ok())
+    const view = await res.json()
+    await page.goto(base + '/?fixture=' + view.id + '#table-' + view.id)
+    await wait('#tbArt .scBoard')
+  }
+  const hex = (key: string) => click('#tbArt [data-loc="' + key + '"] polygon')
+  await fixture('T02')
+  await hex('9:H2')
+  await wait('#tbStack')
+  assert.equal(await page.locator('#tbStack .pieceFace').count(), 2)
+  await click('#tbStack [data-pick="US.A.1.Murphy"]')
+  await click('[data-tool=mode-move]')
+  await click('[data-tool=plan]')
+  await wait('.tbPlan')
+  await hex('9:I2')
+  await wait('[data-tool=backStep]')
+  await hex('9:H1')
+  await wait('[data-tb^="plan:9:I2,9:H1;"]')
+  await click('[data-tool=backStep]')
+  await wait('[data-tb^="plan:9:I2;"]')
+  await hex('9:H1')
+  await click('[data-tb^="plan:9:I2,9:H1;"]')
+  await click('[data-tool=tab-tbLog]')
+  await page.locator('#tbLog').filter({ hasText: '9:H2 → 9:I2 → 9:H1' }).waitFor()
+  await page.reload()
+  await click('[data-tool=tab-tbLog]')
+  await wait('#tbLog .judgeEntry')
+  assert.match(await page.innerText('#tbLog'), /9:H2 → 9:I2 → 9:H1/)
+  await fixture('T03')
+  await click('[data-tool=mode-relocate]')
+  await hex('3:G7')
+  await click('[data-tool=resetAim]')
+  await hex('3:G7')
+  await hex('3:I3')
+  await wait('#modal [data-tb^="relocate/"]')
+  await fixture('T03', [
+    'shiftAT/US.Arm.A.1.1/3:G7/GE.Pz.1.2.2',
+    'auto',
+    'auto',
+    'pass',
+    'pass',
+    'pass',
+    'auto',
+    'auto',
+  ])
+  await click('[data-tool=mode-haltFire]')
+  await hex('3:I4')
+  await wait('.tbPlan')
+  await hex('3:F8')
+  await wait('#tbStack [data-tb^="haltFire/"]')
+  await fixture('T02', Array(46).fill('auto'))
+  await wait('.tbPicks button[aria-pressed=true] img')
+  const id = await page.locator('.tbPicks [aria-pressed=true]').first().getAttribute('data-tb')
+  await click('.tbPicks [data-tb="' + id + '"]')
+  await wait('.tbPicks [data-tb="' + id + '"][aria-pressed=false]')
+  await click('.tbPicks [data-tb="' + id + '"]')
+  await wait('.tbPicks [data-tb="' + id + '"][aria-pressed=true]')
+  await fixture('M08', Array(27).fill('auto'))
+  await wait('#tbArt image[href="/assets/counter/US.Arm.A.1.4_F.png"]')
+  await click('[data-tool=inspect]')
+  await hex('3:B12')
+  await wait('#tbStack .pieceLine img[src="/assets/mark/US.Concealment.png"]')
+  assert.equal(await page.locator('#tbStack .pieceFace[src^="/assets/counter/"]').count(), 1)
+  assert.equal(await page.locator('#tbStack .pieceLine').count(), 2)
+  await page.keyboard.press('Escape')
+  assert.equal(await page.locator('#tbStack').count(), 0)
+
+  await fixture('T02')
+  await click('[data-tb="company/US.A"]')
+  await click('[data-tb="platoon/US.A.2"]')
+  await page.locator('.tbFormation').filter({ hasText: '已激活' }).waitFor()
+  assert.match(await page.innerText('.tbFormation'), /2 排/)
+  await fixture('M08', Array(73).fill('auto'))
+  await click('#tbUnits [data-pick="US.B.3.1"]')
+  await click('[data-tool=together]')
+  await click('[data-tool=mode-assault]')
+  await click('[data-tool=plan]')
+  await wait('.tbPlan')
+  await hex('11:C4')
+  await wait('[data-tool=backStep]')
+  await hex('11:D3')
+  await click('[data-tb^="plan:11:C4,11:D3;stack:assault/"]')
+  await click('[data-tool=tab-tbLog]')
+  await page.locator('#tbLog').filter({ hasText: '一同行动' }).waitFor()
+  const retreatSetup = [
+    'coordinate',
+    'HE/US.A.1.Murphy/9:H6',
+    'small/US.A.1.1/9:G5/GE.1.1.Steiner',
+    'small/US.A.1.2/9:G5/GE.1.1.Steiner',
+    'small/US.A.1.3/9:G5/GE.1.1.Steiner',
+    'small/US.A.2.1/9:G5/GE.1.1.Steiner',
+    'small/US.A.2.2/9:G5/GE.1.1.Steiner',
+    'move/US.A.2.Cherry/9:D3',
+    'move/US.A.2.3/9:E4',
+    'move/US.A.1.Murphy/9:G2',
+    'pass',
+    'withdraw/GE.1.1.2/9:H7',
+  ].map((k) => 'live:' + k)
+  await fixture('T02', retreatSetup)
+  await wait('.tbPlan')
+  await hex('9:I7')
+  await wait('[data-tb="retreat/9:I7"]')
+  await hex('9:J7')
+  await wait('[data-tb="retreat/9:I7,9:J7"]')
+  await click('[data-tool=retreatBack]')
+  await hex('9:I8')
+  await click('[data-tb="retreat/9:I7,9:I8"]')
+  await click('[data-tool=tab-tbLog]')
+  await page.locator('#tbLog').filter({ hasText: '9:I7 → 9:I8' }).waitFor()
+  await click('[data-tb=undo]')
+  await wait('.tbPlan')
+  await page.reload()
+  await wait('.tbPlan')
+  await hex('9:I7')
+  await click('[data-tb="retreat/9:I7"]')
+  await click('[data-tool=tab-tbLog]')
+  await page.locator('#tbLog').filter({ hasText: '9:I7 · 1 格' }).waitFor()
+  await fixture('T04')
+  await click('#tbUnits [data-pick="GD.1.Federov"]')
+  await wait('#tbStack')
+  await wait('#tbArt .commandDot')
+  assert.match(await page.locator('[data-tool=range]').innerText(), /指挥范围 · 3 格/)
+  await click('[data-tool=range]')
+  assert.equal(await page.locator('#tbArt .commandDot').count(), 0)
+  await click('[data-tool=tab-tbChat]')
+  await page.fill('#tbText', '<b>测试留言</b>')
+  await click('[data-tool=post]')
+  const reader = await browser.newPage()
+  await reader.goto(page.url())
+  await reader.locator('[data-tool=tab-tbChat]').click()
+  await reader.locator('#tbFeed').filter({ hasText: '<b>测试留言</b>' }).waitFor({ timeout: 9000 })
+  assert.equal(await reader.locator('#tbFeed b').filter({ hasText: '测试留言' }).count(), 0)
+  await reader.close()
+  assert.deepEqual(errors, [])
+  console.log(
+    'PASS M01/M08/M44 preview, setup, orientation, entry, hidden placement, reload, undo, turn, mobile',
+  )
+} catch (e) {
+  await shot('M-failure')
+  console.error(errors)
+  throw e
+} finally {
+  await browser.close()
+  app.close()
+}

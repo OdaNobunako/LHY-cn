@@ -1,0 +1,211 @@
+
+LHY-ETO Change Log
+
+v5.0.2
+
+Module:
+* Fixed British 44 RTR.
+
+Missions:
+* Updated Mission 21 (44 RTR).
+
+
+v5.0.1
+
+Saved games from v4.x are playable.
+
+Module:
+* Added Russian Regular LATW.
+* Added Vol-5 King & Country expansion.
+* Updated BR 6-pdr #4 with correct range.
+* Updated the US M1 57mm ATG (no longer generic).
+* Updated Player Aids. (Dec-3 2024)
+* Updated Game Track. (Dec-3 2024)
+* Updated as per Counter/Mission Errata. (Jun-26 2025)
+
+Missions:
+* Updated Mission 8 (OBJ - Church & 8 Wooden Buildings).
+* Updated Mission 13 (removed text box).
+* Updated Mission 21 (Jagdpanther & FJ MG).
+* Updated Mission 24 (corrected US text box).
+* Updated Missions 18, 20, 29-31 and 43 (FJ MG).
+* Updated Missions 7 & 10 (US M1 57mm).
+
+
+
+v4.13
+
+Module:
+* Fixed Russian Guard Infantry 1/3/1 GD.
+* Fixed German 3Kp Pz (Plt 3).
+* Updated 'Stacking options' (lowered separation of pieces).
+
+Missions:
+* Updated DYO Missions ( both East and West Front forms now included).
+* Updated Mission 43 (errata 2024-04-08).
+* Refreshed Missions 44, 47, 49, 56 & 58.
+
+
+v4.12
+
+Missions:
+* Fixed Mission 17 (replacing Sector 16 with 19).
+
+
+v4.11
+
+Saved games from v4.1 are playable.
+
+Module:
+* Fixed Mission Card 53.
+* Updated Player Aids. (Dec-1 2023).
+* Updated Game Track. (Jan-1 2024).
+
+
+v4.1
+
+Module:
+* Suppressed event reporting (to chat/log) of pieces moving from 'Forces' window.
+* Fixed 'Fire Action' not rotating.
+* Fixed 'Text Label' on Mines/Roadblock/Wire.
+
+Missions:
+* Added Mission Cards from Vols 1-2, 4 & MP1.
+* Fixed Mission 28 not loading.
+
+
+v4.0
+
+Saved games from previous versions of the Vassal Player (<3.7) is not supported.
+
+Module:
+* Added 'Action Status' (red "X") as a visual cue to denote units that have conducted an action.
+* Updated to require Vassal Player version 3.7.5+.
+* Updated Mouse-over-Stack Viewer in all windows.
+* Updated Player Aids. (Oct-13 2023)
+* Updated Game Track. (May-5 2023)
+* Updated 'Player', 'Graveyard' and 'Set Up' windows (combined "Forces" window).
+* Updated 'Assembly' (Default:OFF) & 'Illumination' (Default:Selected) "Show Area" hotkeys. 
+* Updated events reporting (to chat/log).
+
+Missions:
+* Added Pre-defined Setups for missions from Volume 4 & Map Pack 1.
+* Updated Pre-defined Setups for Volumes 1 & 2.
+
+Notes:
+* Game Track has a 'Calculate Time Lapse' button (left most) which will move time in 2-5 minute increments.
+* Game Track has a 'Synchronize to Time Track' button (right most) which will reset the "calculator" game time to the current
+time track hour/10 minutes/minute values.
+* Russian Leaders sent to the time track will be placed 5 minutes ahead and "reduced" to (replaced by) next leader.
+* American & German Leaders when sent to the time track will be placed 7 minutes ahead.
+* A larger hex size to unit size ratio has been adopted.
+* Placing an 'Overwatch' marker (context menu or Alt+P) on a vehicle will also remove it's 'Motion' marker.
+* 'Remove Actions' will also clear movement trails from units of the owning player side. 
+
+
+v3.00
+
+Saved games from previous versions of the Vassal Player (<3.7) is not supported.
+
+Module:
+* Added red "H" to Mines/Wire as visual cue to denote 'Hidden' state.
+* Improved ('M'|'S') visibility of Motion markers (Alt+V toggle).
+* Updated "Dice Tray" and die results reporting in chat.
+* Updated to require Vassal Player version 3.6.4+. 
+* Updated "End Turn" to reset unit rotations to face top of screen and deselect all pieces.
+* Updated "Hide" opacity to 60% (from 40%). Opponent will see no counter.
+* Updated FOs & Primary Impact markers to not stack (select normally/band-select using "Alt+MouseButton").
+* Updated Player Aids. (Dec-31 2021)
+* Updated Game Track. (Dec-31 2021)
+* Updated LOS Thread. Will not show to opponent. Default: persistant until map (or toolbar icon) is clicked.
+* Updated "Player" and "Set Up" windows.
+* Upadated "stack viewer" to show pieces at 75% size (max. 10 pieces).
+* Updated 'Assembly' markers to now be selected normally (band-select using "Alt+MouseButton").
+* Updated 'Send to" Graveyard/Cups/Game Track to reset status (state/orientation) of counter.
+* Fixed GE 'Pak 40' & 'IG 75' units.
+* Fixed US AB FOs.
+* Fixed "Movement Trails" to explicitly toggle ON|OFF when rotating units.
+* Fixed 'Assembly' (Default:ON-Close) & 'Illumination' (Default:ON) "Show Area" hotkeys. 
+* Fixed issues relating to events reporting (to chat/log).
+* Refreshed Pre-defined Setups.
+
+NOTE: IPs, Mines, Wire, FPs, Text boxes/hexes do not stack. Can now be selected normally (band-select requires "Alt+MouseButton").
+
+
+v2.12
+
+Module:
+* Expanded US MGs to 11 units.
+* Added Charlie Co (1st Plt.) and Baker Co (2nd Plt.) to 'US Armored'.
+* Added US Jeeps to 'US Carriers & FVs'.
+* Added Flamethrower to 'US Infantry Supports & Mortars'.
+* Updated sectors 25, 34, 35, and 36.
+* Added 'Send to Mortar Pending' option to MFA counter types.
+* Added 'Send to Time Track' option to NVU Leader counter types.
+* Added layered Motion markers (Alt+V toggle). Motion markers rotate on "Ctrl+]" (CW) and "Ctrl+[" (CCW).
+* Updated Player Aids (6.24.2021).
+* Updated British AFVs (CO/Firefly).
+* Refreshed Pre-defined Setups.
+
+
+v2.11
+
+Module:
+* Updated Combat Tables (SA/AT/M Fire, Assault, and Terrain). 
+* Added Fighting Vehicles (White Oval).
+* Corrected various (US/GE) Towed Guns.
+* Updated "Remove Actions". Will now only remove actions belonging to 'PlayerSide'.
+* Updated 'Sector 12' (Sector_12.jpg).
+* Updated LOS to be visible only when persistent (Ctrl+Click&Drag).
+
+
+v2.10
+
+Module:
+* Update to Vassal 3.5.3 is required. This will invalidate previous saves. 
+* Updated markers (rounded corners & shadow).
+* Added 'Destroy FP' command to replace FP with corresponding IP.
+* Changed the Concealment marker so that the owner see's a "C". The other side(s) will see a marker.
+* Hidden units will become translucent (dim) to 75% for owning player. Opposing player will see nothing.  
+* Reorganized Squad/Section cups.
+* Added player side set up (private) windows (players now have a setup window/draw cup).
+* Reorganized Player Aids (TEM/Tables).
+* Updated main map window/toolbar icons.
+* LOS is visible to other player. Counters will dim to 40%.
+* General Markers will no longer allow Motion (green/red) and Overwatch to be selected by non-vehicular units.
+* Added M/S (Moving/Stopping) in upper right corner to the motion markers. 
+* Added 'Missions' to toolbar which will now make mission descriptions always accessible.
+* Updated reporting. Now reports more states (disruption/recover/shocked/final/etc.).
+* Added Sectors 25 and 34 to maps inventory.
+* Stack Viewer will now show the current rotation of pieces.
+* Added 'Hero' to respective 'Actions' menu.
+* Added 5 hex (no closer than) and 10 hex (no farther than) radius area of effect to Assembly marker.
+* Added Map Overview.
+* Updated mission descriptions as at Feb-2021.
+* Adding SetUp counters (full/half/quarter) opaque/translucent hex outlines to better denote scenario features.
+* Game Track now reports time lapse, casualty, initiative as markers are moved.
+* Added 'temporary' AB FO Final side counters pending new artwork.
+* Added 'Map Flares' (Ctrl+MainMouseButton) to provide a means to highlight a point of interest.
+* Hidden units will be translucent (40%) to owning player while being completly invisible to the opponent.
+* Added "Get Truck" menu item to towed guns.
+* Added Notes window to record/exchange "secrets". 
+
+* DRMs *
+The value of ATDRM/e counters can be directly set by keying numbers 1-8 to set positive values. Use "Shift+1" to "Shift+4" to set negative values (-1 to -4). SA/MDRMs can likewise be set by using numbers 1-3 for positive values and "Shift+1" to "Shift+4" to set negative values (-1 to -4).
+
+* Auto-remove markers *
+Ease of use feature to automate marker removal during the Activation Cycle/Clean Up Phases as follows:
+Remove DRMs - will remove all SA/ATDRMs and ignore MDRMs.
+Remove Actions - will remove Fire and Maneuver/Recovery markers.
+End Turn - 1) will reset pieces that have moved;
+           2) remove *all* DRMs;
+           3) remove *all* markers except motion(green), regrouping, and smoke.
+Mark all pieces on this map as not moved - the original(vassal default) 'Reset Movement'.
+
+Excluded: fortifications (IPs, Wire, Mines, FPs), Control, Concealment, Smoke, Regrouping, and (Green)Motion.
+
+*Main toolbar menu*
+Icons courtesy of Andrea Cantatore.
+
+*Carriers, FPs and FVs*
+Fortified Positions, Trucks and Halftracks are numbered 1-11. First select the unit and use numbers 1-9 to set the Unit ID (upper right number on the counter) to the corresponding number. Use "Shift+0" to set ID to '10' and "Shift+1" to set it to '11'.

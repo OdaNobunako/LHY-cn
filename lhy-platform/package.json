@@ -1,0 +1,32 @@
+{
+  "name": "lhy-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node server/main.ts",
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "e2e": "node tests/browser.ts && node tests/scenarios-browser.ts",
+    "missions:verify": "node --test tests/scenarios.test.ts tests/automation.test.ts",
+    "battles:verify": "node tools/verify-battles.ts",
+    "rules:build": "python -X utf8 tools/build-rules.py",
+    "rules:verify": "python -X utf8 tools/build-rules.py --verify",
+    "maps:build": "node tools/maps.ts",
+    "maps:verify": "node tools/maps.ts --verify",
+    "marks:build": "node tools/marks.ts",
+    "marks:verify": "node tools/marks.ts --verify",
+    "catalog": "node tools/catalog.ts",
+    "format": "prettier --write apps packages server tests tools",
+    "check": "npm run maps:verify && prettier --check apps packages server tests tools && npm run typecheck && npm test && npm run e2e"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "playwright-core": "^1.56.1",
+    "prettier": "^3.10.3",
+    "typescript": "~5.9.3"
+  }
+}
